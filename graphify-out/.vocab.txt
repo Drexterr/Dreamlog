@@ -560,6 +560,7 @@ conditions
 confidence
 config
 configs
+configurable
 configuration
 configure
 configured
@@ -707,7 +708,6 @@ decoded
 decoder
 decorative
 decrypt
-dedup
 dedupe
 deep
 defang
@@ -762,6 +762,7 @@ descriptive
 descriptors
 design
 desktop
+dest
 destination
 destroy
 destructive
@@ -1099,7 +1100,6 @@ filmic
 filter
 filters
 final
-finalise
 finalize
 find
 finding
@@ -1596,7 +1596,6 @@ leaves
 ledger
 leftover
 legacy
-legal
 len
 length
 lenis
@@ -2055,7 +2054,6 @@ pastels
 pasting
 patch
 path
-pathlib
 paths
 pattern
 patterns
@@ -2440,6 +2438,7 @@ relevant
 reliable
 reload
 remaining
+remark
 remedial
 remember
 remove
@@ -2533,7 +2532,6 @@ revenue
 reverses
 revert
 review
-reviewed
 reviewing
 reviews
 revision
@@ -2728,7 +2726,6 @@ showcase
 shown
 shows
 shutdown
-shutil
 sibling
 side
 sidebar
@@ -2851,7 +2848,6 @@ start
 started
 starter
 starting
-starttag
 startup
 startups
 stat
@@ -2916,7 +2912,6 @@ sub
 subject
 submission
 submit
-subprocess
 subscribers
 subscription
 subsections
@@ -2939,7 +2934,6 @@ sunday
 suno
 supabase
 support
-supporting
 supports
 suppress
 suppresses
@@ -3047,7 +3041,6 @@ threejs
 threshold
 through
 tick
-tidy
 tie
 tied
 tier

@@ -121,7 +121,8 @@ produces the iOS binary from the same code. The items below are the iOS-only set
 - [ ] **Enroll in the Apple Developer Program** ($99/year) — do this first, approval can take
       1–2 days. Everything below needs it.
 - [ ] **Supabase: enable the Apple provider** (Dashboard → Authentication → Providers → Apple,
-      bundle ID `com.talktoode.app`). Without this, the new Apple button returns an error.
+      bundle ID `com.talktoode.app` in "Client IDs"; no Services ID or secret key needed for
+      native app sign-in). Without this, the new Apple button returns an error.
 - [ ] **Firebase: add an iOS app** (bundle `com.talktoode.app`) and download
       `GoogleService-Info.plist` → save as `mobile/GoogleService-Info.plist` and add
       `"googleServicesFile": "./GoogleService-Info.plist"` under `ios` in `app.json`.
@@ -129,10 +130,9 @@ produces the iOS binary from the same code. The items below are the iOS-only set
       Android builds are unaffected.
 - [ ] **APNs key**: Apple Developer portal → Keys → create an APNs key → upload to Firebase
       project settings → Cloud Messaging. Without it, FCM cannot deliver to iOS devices.
-- [ ] **Google Sign-In on iOS**: create an iOS OAuth client ID in Google Cloud Console, then
-      add `{ "iosUrlScheme": "com.googleusercontent.apps.XXXX" }` to the
-      `@react-native-google-signin/google-signin` plugin config in `app.json`. Without it,
-      Google sign-in crashes on iOS.
+- [x] **Google Sign-In on iOS**: ✅ the iOS OAuth client's `iosUrlScheme` is set in `app.json`
+      (commit acd2d00). Google login runs through Supabase in a browser, so nothing more is needed
+      (just confirm `…/auth/callback` is in Supabase's Redirect URLs).
 - [ ] **Apple IAP** — see section 1. Code is done (`expo-iap` + server verification);
       what remains here is creating the products in App Store Connect and setting
       `APPLE_SHARED_SECRET` on the backend.
@@ -176,11 +176,11 @@ Email:    bharatbanthia2207+tester@gmail.com
 Password: (in the team password manager - ODE_QA_PASSWORD in CI / EAS secrets; never commit it)
 ```
 
-- [ ] **Activate it**: a confirmation email was sent to your Gmail inbox (plus-addressing
-      delivers it to bharatbanthia2207@gmail.com) — click the link. Alternatively confirm the
-      user in Supabase Dashboard → Authentication → Users → ⋮ → Confirm email.
-- [ ] **Seed it with data** before App Review: log in on a device, record 3–5 entries so
-      reviewers see reflections, mood charts, and the timeline populated.
+- [x] **Activate it**: ✅ confirmed (verified in Supabase 2026-11-25; last sign-in 2026-10-14).
+- [x] **Seed it with data** before App Review: ✅ verified 2026-11-25 - 12 entries (9 with
+      reflections, 1 crisis example), 2 follow-ups, 1 therapy session, 1 weekly review, Pro plan
+      until 2027-08-03. Its terms of service are not yet accepted, so the first login shows the
+      accept-terms screen; mention that in the review notes.
 - [ ] Housekeeping: an earlier orphan account `dreamlog.tester01@gmail.com` (unconfirmed) can
       be deleted from the Supabase users list.
 - [ ] **Rotate the demo password now** (Supabase → Authentication → Users). The old one was

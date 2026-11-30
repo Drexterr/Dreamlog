@@ -1,25 +1,25 @@
-# Graph Report - dream  (2026-10-27)
+# Graph Report - dream  (2026-10-28)
 
 ## Corpus Check
-- 783 files · ~901,917 words
+- 785 files · ~902,134 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 57 file(s) not represented in the graph (top: .xml 19, .ttf 9, (none) 8)
 
 ## Summary
-- 9800 nodes · 32895 edges · 504 communities (375 shown, 129 thin omitted)
+- 9805 nodes · 32898 edges · 511 communities (379 shown, 132 thin omitted)
 - Extraction: 96% EXTRACTED · 4% INFERRED · 0% AMBIGUOUS · INFERRED: 1442 edges (avg confidence: 0.86)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `e4b801ca`
+- Built from commit: `1a7b889c`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
 ## Community Hubs (Navigation)
 - billing_test.go
 - testing.T
-- github.com/google/uuid.UUID
 - context.Context
+- github.com/google/uuid.UUID
 - regressionDB
 - therapy_test.go
 - live-browser.js
@@ -29,15 +29,15 @@
 - index.ts
 - time.Time
 - mobile/package.json
-- ref_node_fs
-- github.com/gin-gonic/gin.Engine
+- ref_node_path
+- ErrorHandler
 - go.uber.org/zap.Logger
 - detect-html.mjs
 - useTheme
 - Entry
 - .handle
 - TherapistNotesService
-- settings.tsx
+- testIDs.ts
 - api
 - index.mjs
 - region.ts
@@ -47,7 +47,7 @@
 - resumeSession
 - BadRequest
 - NewClaudeService
-- app/_layout.tsx
+- onboarding.tsx
 - Architecture Decision Records
 - session.tsx
 - upload.ts
@@ -81,11 +81,11 @@
 - insert-ui.mjs
 - hook-admin.mjs
 - LifeChapter
-- NewEntryReconciler
+- Nudge
 - csp-hashes.cjs
 - hook-before-edit.mjs
 - ref_react
-- documentRefForElement
+- workerFixture
 - mount
 - envelope_test.go
 - analysisTestUser
@@ -110,13 +110,13 @@
 - Three.js Interaction
 - newConvTestRouter
 - with
-- processing/[id].tsx
+- react-native
 - UX Writing
 - context-signals.mjs
 - manual-edits-buffer.mjs
 - live-poll.mjs
 - phone-ui.mjs
-- newConvSvc
+- newWorkerFixture
 - newEntryTestRouter
 - newShareTestRouter
 - Person
@@ -140,7 +140,7 @@
 - bolder.md
 - StaticElement
 - relTestRouter
-- AnnualReview
+- ShareLink
 - therapy/index.tsx
 - onboard.md
 - kie.mjs
@@ -163,8 +163,8 @@
 - Design Audit
 - .Upgrade
 - Life Chapters Segment Endpoints
-- newJourneyTestRouter
-- newNoteWorkerForTest
+- AuthMiddleware
+- run.mjs
 - US-First Global GTM Strategy
 - IAPService
 - newNotesExpansionService
@@ -174,7 +174,7 @@
 - Voice Check-In Pipeline
 - Extract Flow
 - live.mjs
-- init
+- doctor.mjs
 - Analysis & Synthesis Instructions
 - Mockup Design Aesthetics & Theme
 - newJWKSTestRouter
@@ -187,9 +187,9 @@
 - colorize.md
 - parseRgb
 - The taste floor
-- As
+- NewWaitlistService
 - dependencies
-- critique-storage.mjs
+- settings.tsx
 - healthcheck
 - GSAP & Framer Motion — Scroll Animations Skill
 - CORE DIRECTIVE: AWWWARDS-LEVEL IMAGE ART DIRECTION
@@ -197,18 +197,17 @@
 - createLiveBrowserSessionState
 - SKILL: Industrial Brutalism & Tactical Telemetry UI
 - MainApplication.kt
-- NewAuthService
+- captureElementToBlob
 - users
 - Medium
 - adapt.md
-- newExportTestRouter
+- Conflict
 - Handle `generate`
 - Phase 1: Discovery Interview
 - Typography
 - checkElementDesignSystemDOM
 - collectBrowserFindings
 - Animation Standards Reference
-- streakTestRouter
 - buildPDF
 - tasteskill: Anti-Slop Frontend Skill
 - Appendix B - Canonical Sources (read these before reinventing)
@@ -232,18 +231,18 @@
 - therapists
 - MainActivity.kt
 - PROMPT 1 — Mobile App
-- High
+- Load
 - maestro/config.yaml
 - scheduleLazyVisualContrast
 - annualReviewTestRouter
 - .Screen
 - therapy_sessions
-- check-qa-pipeline.mjs
+- New
 - 4. DESIGN ENGINEERING DIRECTIVES (Bias Correction)
 - Simplify the Design
 - Hardening Dimensions
 - readConfig
-- deleteAccount
+- FCMService
 - Hierarchy.java
 - .GenerateChapterSummary
 - iOS Launch Checklist (App Store)
@@ -276,11 +275,11 @@
 - 10. REFERENCE VOCABULARY (Pattern Names the Agent Should Know)
 - CORE DIRECTIVE: AWWWARDS-LEVEL DESIGN ENGINEERING
 - 22. STYLE VARIATION ENGINE
-- ConversationService
+- Assets
 - Craft Flow
 - Generate Combined Critique Report
 - Product register
-- summarize-ui.mjs
+- Premium hero depth
 - normalizeIgnoreValueEntries
 - syncEditBadgeHitProxies
 - ui-core.mjs
@@ -296,12 +295,13 @@
 - env
 - env
 - Q: Remove the unsupported 180-day retention remark and verify the privacy policy does not promise individual-entry deletion or configurable retention
-- buildWindDownInstruction
+- newProdBillingTherapyService
 - tailwindcss
 - 11. COMPONENT EXECUTION GUIDELINES
 - 18. EXTRA CREATIVITY & IMPLEMENTATION EDGE
 - Common Cognitive Load Violations
 - qt
+- The approved ten-site standard
 - MoodHandler
 - api
 - worker
@@ -310,13 +310,14 @@
 - Backend Analytics And Account Regression Checkpoint
 - Ode — Maestro E2E Test Suite
 - Product
+- .TeamMood
 - 9. AI TELLS (Forbidden Patterns)
 - Component Building Principles
 - 12. THE COMBINATORIAL VARIATION ENGINE
 - 8. ANTI-AI-SLOP RULES
 - Persona-Based Design Testing
 - isScreenReaderOnlyTextStyle
-- jwksCache
+- Approved website redesign — 20 October 2026
 - Backend Therapist Data Checkpoint
 - Export Screen Unit Checkpoint
 - with
@@ -333,12 +334,16 @@
 - 4. HERO MINIMALISM RULES
 - Cognitive Load Assessment
 - collectRepeatedSectionKickerCandidates
-- resolveLiveInjectionAnchor
-- NotesOCROutput
+- acceptedDomAlreadyClean
+- Storage Coverage Expansion
+- AuthService
+- NewWaitlistHandler
+- WaitlistService
 - services
 - minio-init
 - redis
 - DreamLog Architecture
+- Q: check why paperclip ai api is failing
 - Backend White-Box and Black-Box Checkpoint
 - Therapist Notes Whitebox Coverage Expansion
 - env
@@ -460,7 +465,7 @@
 - **Crisis Safety Strategy** — docs_architecture_crisis_detection, docs_decisions_adr_002, docs_decisions_adr_013, docs_decisions_adr_014, docs_testing_crisis_detection, docs_legal_terms_and_conditions_medical_disclaimer [INFERRED 0.95]
 - **Therapy Mode Invariants** — docs_architecture_therapy_mode, docs_decisions_adr_011, docs_decisions_adr_012, docs_decisions_adr_015, docs_decisions_adr_016, docs_testing_therapy_mode [INFERRED 0.95]
 
-## Communities (504 total, 129 thin omitted)
+## Communities (511 total, 132 thin omitted)
 
 ### Community 0 - "billing_test.go"
 Cohesion: 0.17
@@ -468,27 +473,27 @@ Nodes (24): fakeServiceError, loginRequest, registerRequest, contextKey, jwksKey
 
 ### Community 1 - "testing.T"
 Cohesion: 0.01
-Nodes (307): TestIsProduction_FailsClosed(), TestIAPCatalog_CoversAllPaidPlanPeriods(), TestUser_EffectivePlan(), TestIsStreakMilestone(), TestNextStreakMilestone(), extractName(), TestExtractName_FallsBackToName(), TestExtractName_FromFullName() (+299 more)
+Nodes (265): TestIsProduction_FailsClosed(), TestIAPCatalog_CoversAllPaidPlanPeriods(), TestUser_EffectivePlan(), TestIsStreakMilestone(), TestNextStreakMilestone(), newVersionTestRouter(), TestVersion_EmptyIOSStoreURL(), TestVersion_NoAuthRequired() (+257 more)
 
-### Community 2 - "github.com/google/uuid.UUID"
-Cohesion: 0.02
-Nodes (38): Flashback, ExportEntrySummary, ClientSummary, ClientTherapistLink, Therapist, TherapistLinkRequest, ClientSessionRow, ExternalClientRow (+30 more)
+### Community 2 - "context.Context"
+Cohesion: 0.03
+Nodes (29): ClientSessionRow, TherapistOverview, collectSessions(), CipherRow, TherapistNotesRepository, WrappedKeyRow, scanClientSession(), TestNotes_ExternalClient_OwnershipIsolation() (+21 more)
 
-### Community 3 - "context.Context"
+### Community 3 - "github.com/google/uuid.UUID"
 Cohesion: 0.02
-Nodes (49): Nudge, NudgeRepository, PlanExpiryUser, StreakRiskUser, NewNudgeService(), expiringSoonMessage(), NewPlanExpiryScheduler(), Queue (+41 more)
+Nodes (35): ExportEntrySummary, ClientSummary, ClientTherapistLink, Therapist, TherapistLinkRequest, TherapistRepository, sessionIDOrNil(), H1. `DELETE /me` is a soft delete only. All journal and therapy data is retained indefinitely, and a deleted user can keep using the API. (+27 more)
 
 ### Community 4 - "regressionDB"
 Cohesion: 0.05
 Nodes (132): main(), resolvePreviousMasterKey(), supabaseJWKSURL(), main(), resolvePreviousMasterKey(), NewAnalysisRepository(), analyticsAccountEntry(), analyticsAccountExec() (+124 more)
 
 ### Community 5 - "therapy_test.go"
-Cohesion: 0.15
-Nodes (47): TestTherapy_GetSession_AutoExpiresPastActiveSession(), TestTherapy_GetSession_NotFound(), TestTherapy_GetSession_ReturnsMessages(), TestTherapy_ListSessions_EmptyForNewUser(), TestTherapy_ListSessions_ReturnsSummariesNewestFirst(), countRole(), newFakeTherapyRepo(), newStubTherapyService() (+39 more)
+Cohesion: 0.13
+Nodes (51): buildWindDownInstruction(), TestTherapy_GetSession_AutoExpiresPastActiveSession(), TestTherapy_GetSession_NotFound(), TestTherapy_GetSession_ReturnsMessages(), TestTherapy_ListSessions_EmptyForNewUser(), TestTherapy_ListSessions_ReturnsSummariesNewestFirst(), countRole(), newFakeTherapyRepo() (+43 more)
 
 ### Community 6 - "live-browser.js"
 Cohesion: 0.03
-Nodes (119): acceptedDomAlreadyClean(), applyGlobalBarLabelState(), applyPlaceholderSizingStyles(), applySvelteComponentVariantStyle(), averageRgb01(), bufferToBase64(), buildCollapsible(), buildColorModels() (+111 more)
+Nodes (125): addManualContextText(), applyGlobalBarLabelState(), applyPlaceholderSizingStyles(), applySvelteComponentVariantStyle(), bufferToBase64(), buildCollapsible(), buildColorModels(), buildDesignHeader() (+117 more)
 
 ### Community 7 - "checks.mjs"
 Cohesion: 0.04
@@ -496,35 +501,35 @@ Nodes (84): borderColorsFromStyle(), borderWidthsFromStyle(), checkBorders(), ch
 
 ### Community 8 - "TherapySession"
 Cohesion: 0.04
-Nodes (26): EndSessionResponse, ListTherapySessionsResponse, SendTherapyMessageRequest, SendTherapyMessageResponse, TherapyContextSnapshot, TherapyPersona, TherapySession, TherapySessionAnalysis (+18 more)
+Nodes (24): EndSessionResponse, ListTherapySessionsResponse, SendTherapyMessageRequest, SendTherapyMessageResponse, TherapyContextSnapshot, TherapyPersona, TherapySession, TherapySessionAnalysis (+16 more)
 
 ### Community 9 - "User"
-Cohesion: 0.03
-Nodes (38): allPlanDetails(), TestGetPlanLimits_AllPlans(), GetPlanLimits(), Plan, PlanLimits, UpdateUserInput, User, StuckEntry (+30 more)
+Cohesion: 0.02
+Nodes (45): allPlanDetails(), TestGetPlanLimits_AllPlans(), GetPlanLimits(), Plan, PlanLimits, UpdateUserInput, User, StuckEntry (+37 more)
 
 ### Community 10 - "index.ts"
 Cohesion: 0.03
-Nodes (107): computeTrend(), daysAgo(), getStyles(), RelationshipsScreen(), relativeDate(), ROLE_LABEL, sentimentScore(), Trend (+99 more)
+Nodes (103): computeTrend(), daysAgo(), getStyles(), RelationshipsScreen(), relativeDate(), ROLE_LABEL, sentimentScore(), Trend (+95 more)
 
 ### Community 11 - "time.Time"
 Cohesion: 0.03
-Nodes (33): YearSummaryEntry, Company, CompanyMember, TeamDailyMood, ExportData, InsightCardData, InsightShare, CreateShareLinkInput (+25 more)
+Nodes (37): Flashback, YearSummaryEntry, Company, CompanyMember, TeamDailyMood, ExportData, InsightCardData, InsightShare (+29 more)
 
 ### Community 12 - "mobile/package.json"
 Cohesion: 0.03
-Nodes (99): config, dependencies, axios@^1.7.2, expo@~54.0.35, expo-apple-authentication@~8.0.8, expo-blur@~15.0.8, expo-build-properties@~1.0.10, expo-constants@~18.0.13 (+91 more)
+Nodes (105): config, dependencies, axios@^1.7.2, expo@~54.0.35, expo-apple-authentication@~8.0.8, expo-av@~16.0.8, expo-blur@~15.0.8, expo-build-properties@~1.0.10 (+97 more)
 
-### Community 13 - "ref_node_fs"
-Cohesion: 0.03
-Nodes (55): candidates, detectorPath, __dirname, candidates, chrome, hardFails, HERE, keyWhere (+47 more)
+### Community 13 - "ref_node_path"
+Cohesion: 0.04
+Nodes (47): candidates, detectorPath, __dirname, argv, LAN, PORT, ROOT, TYPES (+39 more)
 
-### Community 14 - "github.com/gin-gonic/gin.Engine"
-Cohesion: 0.12
-Nodes (34): adminDo(), adminJWT(), newAdminTestRouter(), opsUser(), TestAdminDLQ_AccessControl(), TestAdminDLQ_ErrorMapping(), TestAdminDLQ_List(), TestAdminDLQ_RequeueAndDiscard_CanonicalIDs() (+26 more)
+### Community 14 - "ErrorHandler"
+Cohesion: 0.06
+Nodes (65): adminDo(), adminJWT(), newAdminTestRouter(), opsUser(), TestAdminDLQ_AccessControl(), TestAdminDLQ_ErrorMapping(), TestAdminDLQ_List(), TestAdminDLQ_RequeueAndDiscard_CanonicalIDs() (+57 more)
 
 ### Community 15 - "go.uber.org/zap.Logger"
 Cohesion: 0.05
-Nodes (32): LapsedUser, TestTruncateToken_ExactlyTwelveChars_Unchanged(), TestTruncateToken_LongToken(), TestTruncateToken_ShortToken_Unchanged(), truncateToken(), TestExpansionReengagementFailures(), TestExpansionReengagementPartialPushFailure(), TestExpansionReengagementRunCancellation() (+24 more)
+Nodes (23): AnnualReview, MonthlyMoodArcDay, AnnualReviewRepository, scanAnnualReview(), sundayDate(), truncate(), fakeAnnualReviewListRepo, AnnualReviewStatus (+15 more)
 
 ### Community 16 - "detect-html.mjs"
 Cohesion: 0.07
@@ -532,7 +537,7 @@ Nodes (32): CSS_IN_JS_EXTENSIONS, detectText(), extFromFilePath(), extractCSSinJ
 
 ### Community 17 - "useTheme"
 Cohesion: 0.05
-Nodes (70): Implementation boundaries, JourneysScreen(), SessionCard(), styles, TagPill(), TemplateCard(), deriveStarter(), GENERIC_STARTER (+62 more)
+Nodes (71): Implementation boundaries, JourneysScreen(), SessionCard(), JourneySessionScreen(), RecordStep(), StepRow(), styles, styles (+63 more)
 
 ### Community 18 - "Entry"
 Cohesion: 0.04
@@ -540,15 +545,15 @@ Nodes (30): NewAnalysisHandler(), CreateEntryInput, Entry, EntryMode, ListEntrie
 
 ### Community 19 - ".handle"
 Cohesion: 0.05
-Nodes (38): TranscriptionJob, ExtractedPerson, PersonExtractionOutput, AnalyzeEntryInput, WhisperResponse, NewNudgeScheduler(), NewTranscriptionWorker(), NewBackoff() (+30 more)
+Nodes (38): TranscriptionJob, ExtractedPerson, PersonExtractionOutput, AnalyzeEntryInput, NewEntryReconciler(), TestEntryReconciler_PendingRequeuedOnlyWhenQueueEmpty(), TestEntryReconciler_RequeuesStuckEntries(), TestEntryReconciler_StoreErrorIsNonFatal() (+30 more)
 
 ### Community 20 - "TherapistNotesService"
-Cohesion: 0.05
-Nodes (24): ClientSession, ExternalClient, CipherRow, BindClientName(), TestNotes_CiphertextMovedBetweenColumns_Rejected(), BindSessionBullets(), BindSessionRawText(), BindSessionSummary() (+16 more)
+Cohesion: 0.06
+Nodes (23): ClientSession, ExternalClient, ExternalClientRow, BindClientName(), TestNotes_CiphertextMovedBetweenColumns_Rejected(), BindSessionBullets(), BindSessionRawText(), BindSessionSummary() (+15 more)
 
-### Community 21 - "settings.tsx"
-Cohesion: 0.05
-Nodes (45): FollowUpScreen(), MessageBubble(), styles, TypingBubble(), CrisisCareView(), MoodDot(), ReflectionScreen(), styles (+37 more)
+### Community 21 - "testIDs.ts"
+Cohesion: 0.04
+Nodes (49): ExportScreen(), Period, PERIODS, styles, FollowUpScreen(), MessageBubble(), styles, TypingBubble() (+41 more)
 
 ### Community 22 - "api"
 Cohesion: 0.07
@@ -559,12 +564,12 @@ Cohesion: 0.06
 Nodes (68): addBrowserFindings(), addVisualContrastFindings(), addVisualContrastResult(), analyzeVisualContrast(), analyzeVisualContrastCandidate(), blendRgba(), browserColorsClose(), browserDesignSystemConfig() (+60 more)
 
 ### Community 24 - "region.ts"
-Cohesion: 0.04
-Nodes (89): AGE_RANGE_LABELS, formatHour(), GOAL_META, GOALS_LIST, initials(), NUDGE_HOURS, PLAN_LABELS, SettingRow() (+81 more)
+Cohesion: 0.05
+Nodes (70): buildSessionOptions(), cardStyles, OptionCard(), PERSONAS, SessionOption, styles, TherapyPricingScreen(), buildPlans() (+62 more)
 
 ### Community 25 - "setLiveState"
-Cohesion: 0.08
-Nodes (69): abortSvelteComponentInjection(), applyEditing(), buildInsertPlaceholderSnapshotFromDom(), buildLocatorForLeaf(), buildPickedAnchorSnapshot(), cancelEditing(), cancelEditingToPicking(), cancelInsertConfigure() (+61 more)
+Cohesion: 0.07
+Nodes (80): abortSvelteComponentInjection(), applyEditing(), buildInsertPlaceholderSnapshotFromDom(), buildLocatorForLeaf(), buildPickedAnchorSnapshot(), cancelEditing(), cancelEditingToPicking(), cancelInsertConfigure() (+72 more)
 
 ### Community 26 - "billingTestUser"
 Cohesion: 0.09
@@ -576,19 +581,19 @@ Nodes (66): buildMissingTargetDirective(), buildResolvedContextDirective(), buil
 
 ### Community 28 - "resumeSession"
 Cohesion: 0.08
-Nodes (64): applyOriginalAttrsToSvelteAnchor(), applyParamDefaults(), applyParamValue(), applyPlaceholderDimensions(), applySavedSessionMeta(), buildParamsPanel(), clampVariantIndex(), closedClipPath() (+56 more)
+Nodes (62): applyOriginalAttrsToSvelteAnchor(), applyPlaceholderDimensions(), applySavedSessionMeta(), clampVariantIndex(), closedClipPath(), commitAcceptedSvelteComponentToDom(), elementMatchesOriginalMarkup(), ensureInsertPlaceholder() (+54 more)
 
 ### Community 29 - "BadRequest"
-Cohesion: 0.08
-Nodes (18): dlqError(), NewRelationshipHandler(), NewTherapistHandler(), NewTherapyHandler(), TestUserIDFromCtx_ReturnsZeroWhenAbsent(), UserIDFromCtx(), TestErrorHandler_LastErrorWins(), TestTextEntryValidation() (+10 more)
+Cohesion: 0.09
+Nodes (15): parseIntQuery(), NewJourneyHandler(), NewTherapistHandler(), TestUserIDFromCtx_ReturnsZeroWhenAbsent(), UserIDFromCtx(), As(), NotFound(), TestAs_UnwrapsFromChain() (+7 more)
 
 ### Community 30 - "NewClaudeService"
-Cohesion: 0.09
-Nodes (37): NewClaudeService(), TestGenerateWeeklyReview_NoAPIKey_ReturnsError(), captureRequestServer(), chatCompletionServer(), TestAnalyzeEntry_CrisisJSON(), TestAnalyzeEntry_DreamMode_ParsesDreamFields(), TestAnalyzeEntry_DreamMode_StubReturnsDreamFields(), TestAnalyzeEntry_EmptyAnalysis_ReturnsError() (+29 more)
+Cohesion: 0.08
+Nodes (42): NewClaudeService(), TestGenerateWeeklyReview_NoAPIKey_ReturnsError(), captureRequestServer(), chatCompletionServer(), TestAnalyzeEntry_CrisisJSON(), TestAnalyzeEntry_DreamMode_ParsesDreamFields(), TestAnalyzeEntry_DreamMode_StubReturnsDreamFields(), TestAnalyzeEntry_EmptyAnalysis_ReturnsError() (+34 more)
 
-### Community 31 - "app/_layout.tsx"
-Cohesion: 0.06
-Nodes (47): ChangeGoalScreen(), GOALS, styles, { width: SW, height: SH }, RootLayout(), AGE_RANGES, COUNTRIES, GOALS (+39 more)
+### Community 31 - "onboarding.tsx"
+Cohesion: 0.12
+Nodes (24): AGE_RANGES, COUNTRIES, GOALS, INTRO_SLIDES, IntroOrb(), introOrbStyles, OnboardingScreen(), handleFinish() (+16 more)
 
 ### Community 32 - "Architecture Decision Records"
 Cohesion: 0.27
@@ -596,43 +601,43 @@ Nodes (3): AI Prompt Architecture, Therapy Mode Architecture, Architecture Decis
 
 ### Community 33 - "session.tsx"
 Cohesion: 0.05
-Nodes (58): JourneySessionScreen(), RecordStep(), StepRow(), styles, ModeGrid(), MODES, RecordingOrb(), RecordScreen() (+50 more)
+Nodes (62): ModeGrid(), MODES, RecordingOrb(), RecordScreen(), RippleRings(), styles, Timer(), VALID_MODES (+54 more)
 
 ### Community 34 - "upload.ts"
-Cohesion: 0.08
-Nodes (48): ADR-0005, AddSessionScreen(), expo-file-system@~19.0.23, deleteRecording(), discardItem(), enqueue(), flush(), getFailedItems() (+40 more)
+Cohesion: 0.05
+Nodes (63): ADR-0005, RootLayout(), clearToken(), isApiError(), AnimatedCircle, AnimatedPath, BrandSplash(), Props (+55 more)
 
 ### Community 35 - "impeccable-paths.mjs"
 Cohesion: 0.08
-Nodes (49): resolveProjectRoot(), CRITIQUE_DIR, firstExisting(), getDesignSidecarCandidates(), getDesignSidecarPath(), getImpeccableDir(), getLegacyLiveAnnotationsDir(), getLegacyLiveConfigPath() (+41 more)
+Nodes (47): resolveProjectRoot(), CRITIQUE_DIR, firstExisting(), getDesignSidecarCandidates(), getDesignSidecarPath(), getImpeccableDir(), getLegacyLiveAnnotationsDir(), getLegacyLiveConfigPath() (+39 more)
 
 ### Community 36 - "EntryAnalysis"
-Cohesion: 0.05
-Nodes (22): EntryAnalysis, PatternRadarResponse, DailyMood, MoodHistoryResponse, StreakInfo, AnalysisRepository, scanAnalysis(), topN() (+14 more)
+Cohesion: 0.07
+Nodes (18): EntryAnalysis, PatternRadarResponse, DailyMood, MoodHistoryResponse, StreakInfo, scanAnalysis(), analysisQuerier, fakeAnalysisGetter (+10 more)
 
 ### Community 37 - "design-system.mjs"
 Cohesion: 0.10
 Nodes (48): addColorObject(), addDesignColor(), addRoundedScale(), addRoundedToken(), addSidecarColors(), addSidecarRadii(), addTypographyFonts(), canonicalDesignFindingKey() (+40 more)
 
 ### Community 38 - "shoot.mjs"
-Cohesion: 0.05
-Nodes (35): 2026-08-21: consolidation after the showcase trio (descent, airfield, maison), 2026-08-21, later the same day, 2026-08-21: triage of three parallel builds (nateherk, agency, saas), 2026-08-21: worldflight mode and the global smoothed playhead, 2026-08-22: bespoke fixed-stage verification state, 2026-08-22, portability pass (v0.2.0), 2026-08-22: the `orrery` build (travel, continuous world), 2026-09-01: counters tick up on entry; fade-in documented properly (+27 more)
+Cohesion: 0.04
+Nodes (40): 2026-08-21, later the same day, 2026-08-21: triage of three parallel builds (nateherk, agency, saas), 2026-08-21: worldflight mode and the global smoothed playhead, 2026-08-22: bespoke fixed-stage verification state, 2026-08-22, portability pass (v0.2.0), 2026-08-22: the `orrery` build (travel, continuous world), 2026-08-23: iOS clip priming hardened; real-device diagnostic added, 2026-09-01: counters tick up on entry; fade-in documented properly (+32 more)
 
 ### Community 39 - "manual-apply.mjs"
 Cohesion: 0.09
-Nodes (48): addOpToManualApplyChunk(), APPLY_EVENT_HARD_TIMEOUT_MS, APPLY_EVENT_SOFT_DEADLINE_MS, buildManualApplyAgentAction(), clearManualApplyTransaction(), collectManualApplyFiles(), compactManualApplyBatch(), compactManualApplyCandidates() (+40 more)
+Nodes (49): addOpToManualApplyChunk(), APPLY_EVENT_HARD_TIMEOUT_MS, APPLY_EVENT_SOFT_DEADLINE_MS, buildManualApplyAgentAction(), clearManualApplyTransaction(), collectManualApplyFiles(), compactManualApplyBatch(), compactManualApplyCandidates() (+41 more)
 
 ### Community 40 - "NewRouter"
-Cohesion: 0.05
-Nodes (42): TestRouter_AdminRoutesOnlyWithService(), NewAuthHandler(), NewExportHandler(), NewRouter(), TestRouterCredentialRateLimitAndProxyRegistration(), TestRouterPublicContractsAndAuthBoundaries(), NewShareHandler(), isPaymentRequired() (+34 more)
+Cohesion: 0.06
+Nodes (34): TestRouter_AdminRoutesOnlyWithService(), NewExportHandler(), NewRelationshipHandler(), NewRouter(), TestRouterCredentialRateLimitAndProxyRegistration(), TestRouterPublicContractsAndAuthBoundaries(), isPaymentRequired(), NewVersionHandler() (+26 more)
 
 ### Community 41 - "el"
 Cohesion: 0.08
-Nodes (49): actionLabel(), applyConfigureBarChrome(), bindConfigureCountPillTooltip(), bindConfigureInlineControlHover(), bindConfigureModifierPillHover(), buildConfigureActionControl(), buildConfigureCountControl(), buildConfigureRow() (+41 more)
+Nodes (54): actionLabel(), applyConfigureBarChrome(), bindConfigureCountPillTooltip(), bindConfigureInlineControlHover(), bindConfigureModifierPillHover(), buildConfigureActionControl(), buildConfigureCountControl(), buildConfigureRow() (+46 more)
 
 ### Community 42 - "live-commit-manual-edits.mjs"
-Cohesion: 0.10
-Nodes (50): allEntryIds(), argVal(), buildRepairBatch(), candidatesForEntry(), changedFilesSinceSnapshot(), clearAppliedEntries(), collectApplyOwnedFiles(), collectRollbackFiles() (+42 more)
+Cohesion: 0.11
+Nodes (48): allEntryIds(), argVal(), buildRepairBatch(), candidatesForEntry(), changedFilesSinceSnapshot(), collectApplyOwnedFiles(), collectRollbackFiles(), commitManualEdits() (+40 more)
 
 ### Community 43 - "impeccable-config.mjs"
 Cohesion: 0.10
@@ -663,8 +668,8 @@ Cohesion: 0.09
 Nodes (43): appendOriginToDirective(), buildTagBlock(), commentClose(), commentOpen(), CONFIG_PATH, detectLineEnding(), __dirname, ensureLiveGitIgnores() (+35 more)
 
 ### Community 50 - "svelte-component.mjs"
-Cohesion: 0.10
-Nodes (45): applyLegacyDeferredAcceptsOnStartup(), appendCssToSvelteStyle(), appendSanitizedCssRule(), applyDeferredSvelteComponentAccepts(), bakeParamValuesInCss(), buildInsertVariantStub(), buildPropContract(), buildPropsScript() (+37 more)
+Cohesion: 0.09
+Nodes (46): applyLegacyDeferredAcceptsOnStartup(), appendCssToSvelteStyle(), appendSanitizedCssRule(), applyDeferredSvelteComponentAccepts(), bakeParamValuesInCss(), buildInsertVariantStub(), buildPropContract(), buildPropsScript() (+38 more)
 
 ### Community 51 - "Ode Marketing Strategy Report"
 Cohesion: 0.04
@@ -676,11 +681,11 @@ Nodes (43): 1. Logo Cover, 1. Monogram + Meaning, 2 × 3 REFERENCE-STYLE LAYOUT,
 
 ### Community 53 - "live-wrap.mjs"
 Cohesion: 0.12
-Nodes (39): hasGeneratedHeader(), HEADER_MARKERS, isGeneratedFile(), isGitIgnored(), argVal(), buildInsertWrapperLines(), computeInsertLine(), INSERT_POSITIONS (+31 more)
+Nodes (40): hasGeneratedHeader(), HEADER_MARKERS, isGeneratedFile(), isGitIgnored(), argVal(), buildInsertWrapperLines(), computeInsertLine(), INSERT_POSITIONS (+32 more)
 
 ### Community 54 - "Internal"
-Cohesion: 0.14
-Nodes (20): emailDomain(), NewB2BHandler(), sameEmailDomain(), suppressSmallGroups(), weightedAvg(), NewLifeChapterHandler(), randomPasscode(), RequireAdmin() (+12 more)
+Cohesion: 0.16
+Nodes (16): APIError, NewLifeChapterHandler(), randomPasscode(), NewAnnualReviewHandler(), TestUserFromCtx_ReturnsNilWhenAbsent(), UserFromCtx(), TestErrorHandler_SecurityRelevantStatuses_LoggedAsSecurityEvent(), Forbidden() (+8 more)
 
 ### Community 55 - "JourneySession"
 Cohesion: 0.08
@@ -688,15 +693,15 @@ Nodes (11): JourneySession, JourneyStep, JourneyTemplate, JourneyRepository, tem
 
 ### Community 56 - ".callCount"
 Cohesion: 0.08
-Nodes (37): contentTypeForKey(), TestNudgeScheduler_CheckinNudge_UsesCheckinPresentation(), makeNudge(), newSchedulerFixture(), TestNudgeScheduler_DispatchesPendingNudge(), TestNudgeScheduler_FCMError_MarksNudgeFailed(), TestNudgeScheduler_GetTokensError_MarksNudgeFailed(), TestNudgeScheduler_MarksNudgeSentAfterSuccess() (+29 more)
+Nodes (38): contentTypeForKey(), TestNudgeScheduler_CheckinNudge_UsesCheckinPresentation(), makeNudge(), newSchedulerFixture(), TestNudgeScheduler_DispatchesPendingNudge(), TestNudgeScheduler_FCMError_MarksNudgeFailed(), TestNudgeScheduler_GetTokensError_MarksNudgeFailed(), TestNudgeScheduler_MarksNudgeSentAfterSuccess() (+30 more)
 
 ### Community 57 - "NewCrisisDetector"
 Cohesion: 0.11
 Nodes (32): chatStub(), TestGenerateChapterSummary_ParsesJSON(), TestGenerateWeeklyReview_MalformedJSON_ReturnsError(), TestGenerateWeeklyReview_ParsesJSON(), TestGenerateYearInReview_MalformedJSON_ReturnsError(), TestGenerateYearInReview_ParsesJSON(), TestTherapySummary_MalformedJSON_ReturnsError(), TestTherapySummary_MoodScoreClampedToBounds() (+24 more)
 
 ### Community 58 - "github.com/gin-gonic/gin.Context"
-Cohesion: 0.16
-Nodes (5): parseIntQuery(), NewTherapistNotesHandler(), consentStore, therapistLookup, TherapistNotesHandler
+Cohesion: 0.20
+Nodes (6): NewTherapistNotesHandler(), TestTextEntryValidation(), BadRequest(), TestNew_WithDetail(), therapistLookup, TherapistNotesHandler
 
 ### Community 59 - "mood.tsx"
 Cohesion: 0.05
@@ -707,8 +712,8 @@ Cohesion: 0.12
 Nodes (22): autoprefixer, eslint, eslint-config-next, postcss, @types/js-cookie, @types/node, @types/react-dom, devDependencies (+14 more)
 
 ### Community 61 - "Conversation"
-Cohesion: 0.09
-Nodes (11): Conversation, ConversationMessage, CrisisResult, ConvRepository, hFakeConvRepo, ConversationRepository, fakeConvCrisis, fakeConvRepo (+3 more)
+Cohesion: 0.12
+Nodes (7): Conversation, ConversationMessage, ConvRepository, hFakeConvRepo, ConversationRepository, fakeConvRepo, raceConvRepo
 
 ### Community 62 - "insert-ui.mjs"
 Cohesion: 0.07
@@ -719,12 +724,12 @@ Cohesion: 0.14
 Nodes (39): ACTIONS, addIgnoreFile(), addIgnoreRule(), addIgnoreValue(), DETECTOR_CONFIG_KEYS, detectorSection(), fileHasImpeccableHookMarker(), HOOK_MANIFEST_TARGETS (+31 more)
 
 ### Community 64 - "LifeChapter"
-Cohesion: 0.09
-Nodes (11): ChapterDetail, CreateChapterInput, LifeChapter, UpdateChapterInput, WeekSummaryEntry, LifeChapterRepository, scanChapter(), fakeLifeChapterRepo (+3 more)
+Cohesion: 0.11
+Nodes (9): ChapterDetail, CreateChapterInput, LifeChapter, UpdateChapterInput, LifeChapterRepository, scanChapter(), fakeLifeChapterRepo, lifeChapterRepo (+1 more)
 
-### Community 65 - "NewEntryReconciler"
-Cohesion: 0.26
-Nodes (7): NewEntryReconciler(), TestEntryReconciler_PendingRequeuedOnlyWhenQueueEmpty(), TestEntryReconciler_RequeuesStuckEntries(), TestEntryReconciler_StoreErrorIsNonFatal(), EntryReconciler, reconcileQueue, stuckEntryStore
+### Community 65 - "Nudge"
+Cohesion: 0.04
+Nodes (30): Nudge, LapsedUser, NudgeRepository, PlanExpiryUser, StreakRiskUser, TestTruncateToken_ExactlyTwelveChars_Unchanged(), TestTruncateToken_LongToken(), TestTruncateToken_ShortToken_Unchanged() (+22 more)
 
 ### Community 66 - "csp-hashes.cjs"
 Cohesion: 0.10
@@ -735,20 +740,20 @@ Cohesion: 0.12
 Nodes (37): allow(), bumpCursorDenial(), cursorBlockMessage(), deny(), done(), escapeRegExp(), findingSignature(), firstMatch() (+29 more)
 
 ### Community 68 - "ref_react"
-Cohesion: 0.03
-Nodes (63): Approved website redesign — 20 October 2026, Deployment, Journal journey and launch waitlist (26 October 2026), Portal behavior, Responsive follow-up — 20 October 2026, Structure, Verification, motion (+55 more)
+Cohesion: 0.04
+Nodes (55): Structure, next, dom, navigations, results, router, dom, metadata (+47 more)
 
-### Community 69 - "documentRefForElement"
+### Community 69 - "workerFixture"
 Cohesion: 0.07
-Nodes (37): addManualContextText(), canRestoreManualEditElement(), collectEditableTextRows(), visit(), collectManualContextPieces(), walk(), contextElementForManualEdit(), copyEditContainerContext() (+29 more)
+Nodes (14): CrisisResult, WhisperResponse, fakeStorageUploader, fakeConvCrisis, fakeTherapyStorage, fakeTTSStorage, WhisperSegment, crisisScreener (+6 more)
 
 ### Community 70 - "mount"
 Cohesion: 0.10
 Nodes (26): HomePage(), mountLanding(), dwell(), formatNum(), lerpRate(), lingerEase(), mixColor(), mount() (+18 more)
 
 ### Community 71 - "envelope_test.go"
-Cohesion: 0.08
-Nodes (59): newKey(), opensUnder(), TestNotesRotation_LostRaceIsNotCounted(), TestNotesRotation_NewTherapistKeysUseTheNewMasterKey(), TestNotesRotation_PreviousKeyDisabledWhenEmptyOrSame(), TestNotesRotation_PreviousKeyKeepsDataReadableAndRewrapsOnUse(), TestNotesRotation_RewrapMasterKey_AllTherapistsAndIdempotent(), TestNotesRotation_StoreWithoutRewrapSupport() (+51 more)
+Cohesion: 0.06
+Nodes (73): newKey(), opensUnder(), TestNotesRotation_LostRaceIsNotCounted(), TestNotesRotation_NewTherapistKeysUseTheNewMasterKey(), TestNotesRotation_PreviousKeyDisabledWhenEmptyOrSame(), TestNotesRotation_PreviousKeyKeepsDataReadableAndRewrapsOnUse(), TestNotesRotation_RewrapMasterKey_AllTherapistsAndIdempotent(), TestNotesRotation_StoreWithoutRewrapSupport() (+65 more)
 
 ### Community 72 - "analysisTestUser"
 Cohesion: 0.14
@@ -756,7 +761,7 @@ Nodes (36): analysisTestJWT(), analysisTestUser(), newAnalysisTestRouter(), newM
 
 ### Community 73 - "DLQAdminService"
 Cohesion: 0.10
-Nodes (13): NoteOCRJob, DLQAdminService, DLQItem, parseDLQ(), rawItemID(), truncateDLQError(), fakeDLQAdmin, dlqEntryRepo (+5 more)
+Nodes (14): NoteOCRJob, DLQAdminService, DLQItem, NewDLQAdminService(), parseDLQ(), rawItemID(), truncateDLQError(), fakeDLQAdmin (+6 more)
 
 ### Community 74 - "CORE DIRECTIVE: IMAGE-FIRST WEBSITE DESIGN TO CODE"
 Cohesion: 0.06
@@ -771,8 +776,8 @@ Cohesion: 0.15
 Nodes (33): buildColor(), CANONICAL_SECTIONS, collectBullets(), collectColorValues(), collectParagraphs(), detectFormat(), extractColors(), extractComponents() (+25 more)
 
 ### Community 77 - "live-accept.mjs"
-Cohesion: 0.13
-Nodes (34): acceptCli(), argVal(), buildCarbonizeReplacement(), decodeHtmlAttr(), deindentContent(), detectCommentSyntax(), escapeRegExp(), expandReplaceRange() (+26 more)
+Cohesion: 0.14
+Nodes (32): acceptCli(), argVal(), buildCarbonizeReplacement(), decodeHtmlAttr(), deindentContent(), detectCommentSyntax(), escapeRegExp(), expandReplaceRange() (+24 more)
 
 ### Community 78 - "Design Engineering"
 Cohesion: 0.06
@@ -783,8 +788,8 @@ Cohesion: 0.11
 Nodes (34): applyStaticDeclaration(), buildBorderOverrideMap(), parseShorthand(), resolveVar(), buildStaticStyleMap(), collectStaticCssRules(), collectStaticCssText(), compareStaticPriority() (+26 more)
 
 ### Community 80 - "initGlobalBar"
-Cohesion: 0.11
-Nodes (32): barPaletteForTheme(), brandMarkSvg(), buildDesignHeader(), buildSteerProcessingDots(), designPanelCss(), detectPageTheme(), ensureAgentPollTooltip(), fetchAgentPollingStatus() (+24 more)
+Cohesion: 0.14
+Nodes (24): applyParamDefaults(), applyParamValue(), barPaletteForTheme(), brandMarkSvg(), buildParamsPanel(), designPanelCss(), detectPageTheme(), ensureAgentPollTooltip() (+16 more)
 
 ### Community 81 - "modern-screenshot.umd.js"
 Cohesion: 0.13
@@ -799,20 +804,20 @@ Cohesion: 0.12
 Nodes (34): chapterJWT(), chapterTestRouter(), sampleChapter(), sampleChapterDetail(), TestCreateChapter_MissingStartDateReturns400(), TestCreateChapter_MissingTitleReturns400(), TestCreateChapter_RepoErrorReturns500(), TestCreateChapter_Returns201() (+26 more)
 
 ### Community 84 - "initPageChat"
-Cohesion: 0.13
-Nodes (33): armPageChatForTyping(), clearSteerAwaitTimer(), collapsePageChat(), expandPageChat(), finishVoiceSession(), focusPageChatInput(), initPageChat(), isEmbeddedPreviewBrowser() (+25 more)
+Cohesion: 0.08
+Nodes (51): armPageChatForTyping(), attachSteerFocusDebug(), attachSteerFocusGuard(), buildSteerProcessingDots(), clearSteerAwaitTimer(), clearSteerFocusRecoverTimer(), collapsePageChat(), expandPageChat() (+43 more)
 
 ### Community 85 - "live-copy-edit-agent.mjs"
-Cohesion: 0.13
-Nodes (30): applyMockWrites(), buildCopyEditBatchPrompt(), checkFrameworkSourceSyntax(), chooseCopyEditAgent(), COMMAND_AUTH_CACHE, commandAuthed(), commandExists(), compactBatchForPrompt() (+22 more)
+Cohesion: 0.14
+Nodes (31): applyMockWrites(), buildCopyEditBatchPrompt(), checkFrameworkSourceSyntax(), chooseCopyEditAgent(), COMMAND_AUTH_CACHE, commandAuthed(), commandExists(), compactBatchForPrompt() (+23 more)
 
 ### Community 86 - "therapist_test.go"
 Cohesion: 0.23
 Nodes (30): newTherapistTestRouter(), registeredTherapist(), TestTherapistHandler_ApproveLinkRequest_Activates(), TestTherapistHandler_ApproveLinkRequest_BadID_Returns400(), TestTherapistHandler_ApproveLinkRequest_NoPending_Returns404(), TestTherapistHandler_ClientBrief_ClientNotLinked_Returns404(), TestTherapistHandler_ClientBrief_GenerateBriefError_Returns500(), TestTherapistHandler_ClientBrief_InvalidClientID_Returns400() (+22 more)
 
 ### Community 87 - "TherapyService"
-Cohesion: 0.11
-Nodes (27): TherapyAudioPrefix(), newProdBillingTherapyService(), startWithPlan(), TestTherapyCredits_CreateFailure_KeepsCredit(), TestTherapyCredits_FreeSessionsNeverConsumeCredits(), TestTherapyCredits_LastCreditSpentThenPaymentRequired(), TestTherapyCredits_NoCredit_Returns402_NoSessionCreated(), TestTherapyCredits_PaidSession_ConsumesOneCredit_StandalonePrice() (+19 more)
+Cohesion: 0.15
+Nodes (19): ClaudeService, TherapyAudioPrefix(), TherapyService, NewTherapyService(), newStubTherapyServiceWithTTS(), TestTherapy_AudioDeletedAfterTranscription(), TestTherapy_ForeignAudioKey_Rejected(), TestTherapy_PaymentRequired_NonStubbedMode() (+11 more)
 
 ### Community 88 - "High-Agency Frontend Skill"
 Cohesion: 0.06
@@ -824,35 +829,35 @@ Nodes (31): analyzeVisualContrast(), analyzeVisualContrastCandidate(), checkColo
 
 ### Community 90 - "pin"
 Cohesion: 0.06
-Nodes (45): __dirname, findHarnessDirs(), generatePinnedSkill(), HARNESS_DIRS, loadCommandMetadata(), pin(), root, unpin() (+37 more)
+Nodes (46): __dirname, findHarnessDirs(), generatePinnedSkill(), HARNESS_DIRS, loadCommandMetadata(), pin(), root, unpin() (+38 more)
 
 ### Community 91 - "Three.js Interaction"
 Cohesion: 0.07
 Nodes (29): Basic Raycasting, Box Selection, Camera Controls, Click to Select, DragControls, Efficient Raycasting, Event Handling Best Practices, FirstPersonControls (+21 more)
 
 ### Community 92 - "newConvTestRouter"
-Cohesion: 0.17
-Nodes (29): newAuthTestRouter(), newHandlerFakeStore(), TestAuthHandler_Login_MissingEmail_Returns400(), TestAuthHandler_Login_MissingPassword_Returns400(), TestAuthHandler_Login_UnknownEmail_Returns401(), TestAuthHandler_Login_ValidCredentials_Returns200(), TestAuthHandler_Login_WrongPassword_Returns401(), TestAuthHandler_Register_DuplicateEmail_Returns409() (+21 more)
+Cohesion: 0.09
+Nodes (55): newAuthTestRouter(), newHandlerFakeStore(), TestAuthHandler_Login_MissingEmail_Returns400(), TestAuthHandler_Login_MissingPassword_Returns400(), TestAuthHandler_Login_UnknownEmail_Returns401(), TestAuthHandler_Login_ValidCredentials_Returns200(), TestAuthHandler_Login_WrongPassword_Returns401(), TestAuthHandler_Register_DuplicateEmail_Returns409() (+47 more)
 
 ### Community 93 - "with"
 Cohesion: 0.07
 Nodes (28): name, runs-on, steps, profile, jobs, build, name, default (+20 more)
 
-### Community 94 - "processing/[id].tsx"
-Cohesion: 0.23
-Nodes (10): MESSAGES, ProcessingScreen(), styles, initHealthKit(), MindfulSessionOptions, writeGoogleFitSession(), writeHealthKitSession(), writeMindfulSession() (+2 more)
+### Community 94 - "react-native"
+Cohesion: 0.12
+Nodes (22): MESSAGES, ProcessingScreen(), styles, ForceUpdateScreen(), Props, styles, initHealthKit(), MindfulSessionOptions (+14 more)
 
 ### Community 95 - "UX Writing"
 Cohesion: 0.06
 Nodes (31): Apply Clarity Principles, Assess Current Copy, Avoid Redundant Copy, Button & CTA Text, Confirmation Dialogs, Confirmation Dialogs: Use Sparingly, Consistency: The Terminology Problem, Don't Blame the User (+23 more)
 
 ### Community 96 - "context-signals.mjs"
-Cohesion: 0.22
-Nodes (12): extractRegister(), cli(), COMMON_DEV_PORTS, devServerSignals(), gatherSignals(), gitSignals(), hasCode(), latestCritique() (+4 more)
+Cohesion: 0.13
+Nodes (23): extractRegister(), cli(), COMMON_DEV_PORTS, devServerSignals(), gatherSignals(), gitSignals(), hasCode(), latestCritique() (+15 more)
 
 ### Community 97 - "manual-edits-buffer.mjs"
-Cohesion: 0.19
-Nodes (22): args, buffer, cwd, pageUrlFilter, remaining, compactManualLogText(), rollbackManualApplyTransaction(), summarizeManualApplyFailures() (+14 more)
+Cohesion: 0.17
+Nodes (25): getLiveAnnotationsDir(), getLiveDir(), clearAppliedEntries(), args, buffer, cwd, pageUrlFilter, remaining (+17 more)
 
 ### Community 98 - "live-poll.mjs"
 Cohesion: 0.15
@@ -862,25 +867,25 @@ Nodes (26): completionAckForAcceptResult(), completionTypeForAcceptResult(), aug
 Cohesion: 0.20
 Nodes (26): adbFailure(), APP, escapeSelectorText(), exportChooserHasFocus(), isVisibleNode(), matches(), normalizeCommand(), odeHasFocus() (+18 more)
 
-### Community 100 - "newConvSvc"
-Cohesion: 0.25
-Nodes (19): makeConvAnalysis(), makeConvEntry(), makeOwnedConvEntry(), newConvSvc(), newOpenConv(), TestConvService_GetOrCreate_IsIdempotent(), TestConvService_GetOrCreate_NewConversation(), TestConvService_GetOrCreate_RejectsPendingAndCrisisEntries() (+11 more)
+### Community 100 - "newWorkerFixture"
+Cohesion: 0.10
+Nodes (33): TestWorker_DuplicateJobForProcessingEntry_IsDropped(), TestExpansionTranscriptionFailureBoundaries(), TestExpansionTranscriptionOptionalFailures(), TestExpansionTranscriptionReenqueueFailure(), TestTypedJournalUsesSafetyPipelineWithoutAudioTranscription(), makeJobPayload(), newWorkerFixture(), TestWorker_AlreadyCompletedEntry_Skips() (+25 more)
 
 ### Community 101 - "newEntryTestRouter"
 Cohesion: 0.18
 Nodes (27): entryTestJWT(), entryTestUser(), newEntryTestRouter(), postEntry(), TestEntryHandler_Create_EmptyBody_Returns400(), TestEntryHandler_Create_MissingAudioKey_Returns400(), TestEntryHandler_Create_MissingAuth_Returns401(), TestEntryHandler_Create_QuotaCheckError_Returns500() (+19 more)
 
 ### Community 102 - "newShareTestRouter"
-Cohesion: 0.07
-Nodes (52): bcryptHash(), newShareTestRouter(), newShareTestRouterWithQuota(), shareTestJWT(), shareTestUser(), TestShareHandler_Create_FreePlanReturns403(), TestShareHandler_Create_MissingAuth_Returns401(), TestShareHandler_Create_PlusQuotaExceededReturns403() (+44 more)
+Cohesion: 0.15
+Nodes (29): NewShareHandler(), bcryptHash(), newShareTestRouter(), newShareTestRouterWithQuota(), shareTestJWT(), shareTestUser(), TestShareHandler_Create_FreePlanReturns403(), TestShareHandler_Create_MissingAuth_Returns401() (+21 more)
 
 ### Community 103 - "Person"
 Cohesion: 0.14
 Nodes (12): Person, PersonDetail, UpdatePersonInput, RelationshipRepository, scanPerson(), sentimentLean(), fakeRelationshipRepo, relationshipMapRepo (+4 more)
 
 ### Community 104 - "newAppleTestService"
-Cohesion: 0.30
-Nodes (12): appleOK(), appleStub(), newAppleTestService(), TestIAP_VerifyApple_BadStatus_IsPurchaseInvalid(), TestIAP_VerifyApple_ProductNotInReceipt_IsPurchaseInvalid(), TestIAP_VerifyApple_ReturnsAppAccountToken(), TestIAP_VerifyApple_SandboxIsFlagged(), TestIAP_VerifyApple_SandboxRetry() (+4 more)
+Cohesion: 0.12
+Nodes (27): NewIAPService(), appleOK(), appleStub(), googleStub(), newAppleTestService(), newGoogleTestService(), TestIAP_Configured(), TestIAP_SandboxAllowed() (+19 more)
 
 ### Community 105 - "detect-url.mjs"
 Cohesion: 0.13
@@ -899,12 +904,12 @@ Cohesion: 0.12
 Nodes (25): bumpEditCount(), clampGroupedToBudget(), clampToBudget(), dedupeAgainstCache(), depthIsSet(), directiveFooter(), ensureFile(), ensureSession() (+17 more)
 
 ### Community 109 - "handleManualEditActivity"
-Cohesion: 0.18
-Nodes (26): clearStoredManualApplyState(), fetchPendingCount(), handleManualEditActivity(), hidePendingApplyDock(), manualApplyLoadingText(), manualApplyStateKey(), manualEditEventForCurrentPage(), numberOrNull() (+18 more)
+Cohesion: 0.19
+Nodes (24): clearStoredManualApplyState(), fetchPendingCount(), handleManualEditActivity(), hidePendingApplyDock(), manualApplyLoadingText(), manualApplyStateKey(), manualEditEventForCurrentPage(), numberOrNull() (+16 more)
 
 ### Community 110 - "live-manual-edit-evidence.mjs"
 Cohesion: 0.15
-Nodes (26): analyzeSourceHint(), buildCandidatesForOp(), buildContextHintsByRef(), buildManualEditEvidence(), collectSearchFiles(), countOps(), decodeBasicHtml(), escapeRegExp() (+18 more)
+Nodes (25): analyzeSourceHint(), buildCandidatesForOp(), buildContextHintsByRef(), collectSearchFiles(), countOps(), decodeBasicHtml(), escapeRegExp(), findContextMatches() (+17 more)
 
 ### Community 111 - "mount"
 Cohesion: 0.14
@@ -912,11 +917,11 @@ Nodes (23): dwell(), formatNum(), lerpRate(), lingerEase(), mixColor(), mount(),
 
 ### Community 112 - "config.go"
 Cohesion: 0.12
-Nodes (28): env(), getEnv(), Load(), mustBeValidURL(), parseBool(), parseDuration(), parseInt(), requireEnv() (+20 more)
+Nodes (15): TestLoad_AppEnvHasNoDevDefault(), TestProductionProblems(), TestProductionProblems_AllowUnverifiedIAP(), TestProductionProblems_UnsetAppEnvIsChecked(), AnthropicConfig, AppConfig, AzureTTSConfig, Config (+7 more)
 
 ### Community 113 - "ClaudeService"
-Cohesion: 0.11
-Nodes (20): ClaudeAnalysisOutput, ClaudeService, TestTherapyPostSessionPrompt_ContainsHistoryAndSchema(), stubAnalysis(), stubDreamAnalysis(), stubFollowUp(), stubTherapyTurn(), truncate() (+12 more)
+Cohesion: 0.09
+Nodes (19): ClaudeAnalysisOutput, TestTherapyPostSessionPrompt_ContainsHistoryAndSchema(), stubAnalysis(), stubDreamAnalysis(), stubFollowUp(), stubTherapyTurn(), truncate(), buildFollowUpSystemPrompt() (+11 more)
 
 ### Community 114 - "Framer Motion (Motion v12) — Full Reference"
 Cohesion: 0.08
@@ -935,12 +940,12 @@ Cohesion: 0.15
 Nodes (25): newTherapyTestRouter(), TestTherapyHandler_EndSession_AlreadyEnded_Returns409(), TestTherapyHandler_EndSession_NotFound_Returns404(), TestTherapyHandler_EndSession_Success_Returns200(), TestTherapyHandler_GetSession_NotFound_Returns404(), TestTherapyHandler_GetSession_ReturnsSession(), TestTherapyHandler_ListSessions_Returns200(), TestTherapyHandler_Presign_ActiveSession_ReturnsURL() (+17 more)
 
 ### Community 118 - "WeeklyReview"
-Cohesion: 0.12
-Nodes (10): MoodArcDay, WeeklyReview, WeeklyReviewRepository, scanWeeklyReview(), aggregateWeekData(), formatShortDate(), fakeWeeklyReviewListRepo, WeeklyReviewStatus (+2 more)
+Cohesion: 0.13
+Nodes (8): MoodArcDay, WeeklyReview, WeeklyReviewRepository, scanWeeklyReview(), fakeWeeklyReviewListRepo, WeeklyReviewStatus, weeklyReviewScanner, fakeWeeklyReviewRepo
 
 ### Community 119 - "newDLQFixture"
-Cohesion: 0.12
-Nodes (22): NewDLQAdminService(), failedNote(), newDLQFixture(), TestDLQAdmin_Discard(), TestDLQAdmin_List_PaginatesNewestFirst_PrivacySafe(), TestDLQAdmin_List_UnparseableAndTruncatedErrors(), TestDLQAdmin_Notes_ListAndRequeue(), TestDLQAdmin_Notes_PhotoGone_Refused() (+14 more)
+Cohesion: 0.13
+Nodes (21): failedNote(), newDLQFixture(), TestDLQAdmin_Discard(), TestDLQAdmin_List_PaginatesNewestFirst_PrivacySafe(), TestDLQAdmin_List_UnparseableAndTruncatedErrors(), TestDLQAdmin_Notes_ListAndRequeue(), TestDLQAdmin_Notes_PhotoGone_Refused(), TestDLQAdmin_Requeue_DoubleClickEnqueuesOnce() (+13 more)
 
 ### Community 120 - "GSAP ScrollTrigger — Full Reference"
 Cohesion: 0.08
@@ -958,9 +963,9 @@ Nodes (3): StaticDocument, StaticElement, checkStaticPageTypography()
 Cohesion: 0.15
 Nodes (23): mergeReq(), patchReq(), relJWT(), relTestRouter(), samplePerson(), samplePersonDetail(), TestGetPersonDetail_InvalidIDReturns400(), TestGetPersonDetail_MissingAuthReturns401() (+15 more)
 
-### Community 124 - "AnnualReview"
-Cohesion: 0.12
-Nodes (8): AnnualReview, MonthlyMoodArcDay, AnnualReviewRepository, scanAnnualReview(), fakeAnnualReviewListRepo, AnnualReviewStatus, annualReviewScanner, fakeAnnualReviewRepo
+### Community 124 - "ShareLink"
+Cohesion: 0.09
+Nodes (7): CreateShareLinkInput, ShareLink, ShareLinkView, ShareRepository, fakeShareRepo, shareLinkRepo, EntrySummary
 
 ### Community 125 - "therapy/index.tsx"
 Cohesion: 0.13
@@ -971,28 +976,28 @@ Cohesion: 0.09
 Nodes (22): Assess Onboarding Needs, Context Over Ceremony, Contextual Help, Design Onboarding Experiences, Documentation & Help, Empty State Design, Feature Discovery & Adoption, Guided Tours & Walkthroughs (+14 more)
 
 ### Community 127 - "kie.mjs"
-Cohesion: 0.10
-Nodes (19): Assets, Camera moves, Encoding, How many assets, Portrait, Real footage the client already has, Seam locking, if you actually need a chain, Stills (+11 more)
+Cohesion: 0.18
+Nodes (10): asUrl(), [cmd, ...rest], findEnv(), H, KEY, loadKey(), MODELS, sleep() (+2 more)
 
 ### Community 128 - "Adaptive Color Theming by Emotional"
 Cohesion: 0.40
 Nodes (5): Adaptive Color Theming by Emotional Goal, DreamLog 5-Phase Development Plan, Pattern Radar, Goal Selection Animation Demo, Flood Fill Reveal Animation
 
 ### Community 129 - "New"
-Cohesion: 0.10
-Nodes (26): AudioKey(), NewStorageService(), expansionSignedURL(), expansionStorageService(), TestStorageExpansionServiceErrors(), TestStorageExpansionServiceIO(), TestStorageExpansionServicePresignKeys(), New() (+18 more)
+Cohesion: 0.18
+Nodes (11): storageTestConfig(), TestStorageDeletePrefix_PaginatesAndDeletes(), TestStorageDeletePrefix_RefusesUnboundedPrefix(), TestStorageEnsureLifecycle_SendsRules(), TestStorageExpansionConfigFailure(), TestStorageExpansionFailuresAndCancellation(), TestStorageExpansionObjectLifecycle(), TestStorageExpansionPresign() (+3 more)
 
 ### Community 130 - "The Toolkit"
 Cohesion: 0.10
 Nodes (20): Animate complex properties, Assess What "Extraordinary" Means Here, For data-heavy interfaces, For functional UI, For performance-critical UI, For visual/marketing surfaces, Implement with Discipline, Interact with the device (+12 more)
 
 ### Community 132 - "newB2BTestRouter"
-Cohesion: 0.11
-Nodes (39): b2bIntPtr(), b2bTestJWT(), b2bTestUser(), defaultCompany(), newB2BTestRouter(), TestB2BHandler_Join_CompanyNotFound_Returns404(), TestB2BHandler_Join_JoinRepoError_Returns500(), TestB2BHandler_Join_MissingAuth_Returns401() (+31 more)
+Cohesion: 0.30
+Nodes (21): b2bIntPtr(), b2bTestJWT(), b2bTestUser(), defaultCompany(), newB2BTestRouter(), TestB2BHandler_Join_CompanyNotFound_Returns404(), TestB2BHandler_Join_JoinRepoError_Returns500(), TestB2BHandler_Join_MissingAuth_Returns401() (+13 more)
 
 ### Community 133 - "NewHookHandler"
-Cohesion: 0.28
-Nodes (20): NewHookHandler(), completedEntry(), doHookRequest(), hookTestJWT(), hookTestUser(), newHookTestRouter(), TestHook_Checkin_CrisisEntry_Returns409(), TestHook_Checkin_Duplicate_Returns409() (+12 more)
+Cohesion: 0.27
+Nodes (21): NewHookHandler(), completedEntry(), doHookRequest(), hookTestJWT(), hookTestUser(), newHookTestRouter(), TestHook_Checkin_CrisisEntry_Returns409(), TestHook_Checkin_Duplicate_Returns409() (+13 more)
 
 ### Community 134 - "newUserTestRouter"
 Cohesion: 0.22
@@ -1011,8 +1016,8 @@ Cohesion: 0.67
 Nodes (3): GitHub GraphQL API Helpers, CodeRabbit Autofix Skill Flow, CodeRabbit Code Review Skill
 
 ### Community 138 - "ThemeContext.tsx"
-Cohesion: 0.05
-Nodes (44): ExportScreen(), Period, PERIODS, styles, expo-sharing@~14.0.8, react-native-view-shot@4.0.3, applied, completed (+36 more)
+Cohesion: 0.07
+Nodes (30): ChangeGoalScreen(), GOALS, styles, { width: SW, height: SH }, applied, completed, Controls(), setup() (+22 more)
 
 ### Community 139 - "animate.md"
 Cohesion: 0.06
@@ -1023,31 +1028,31 @@ Cohesion: 0.10
 Nodes (19): Clean Up, Code Quality, Color & Contrast, Content & Copy, Design System Discovery, Edge Cases & Error States, Final Verification, Forms & Inputs (+11 more)
 
 ### Community 142 - "onAnnotDown"
-Cohesion: 0.16
-Nodes (20): beginEditPin(), buildAnnotationsForCapture(), buildPinElement(), cancelEditingPin(), clampPlaceholderSize(), finalizeEditingPin(), initAnnotOverlay(), localCoords() (+12 more)
+Cohesion: 0.20
+Nodes (17): beginEditPin(), buildAnnotationsForCapture(), buildPinElement(), cancelEditingPin(), clampPlaceholderSize(), finalizeEditingPin(), initAnnotOverlay(), localCoords() (+9 more)
 
 ### Community 144 - "Design Audit"
 Cohesion: 0.10
 Nodes (19): Code Quality, Color and Surfaces, Component Patterns, Content, Design Audit, Fix Priority, How This Works, Iconography (+11 more)
 
 ### Community 145 - ".Upgrade"
-Cohesion: 0.13
-Nodes (15): APIError, NewBillingHandler(), normalizePeriod(), planDuration(), TestNormalizePeriod(), quotaError(), Conflict(), InternalErr() (+7 more)
+Cohesion: 0.20
+Nodes (9): NewBillingHandler(), normalizePeriod(), planDuration(), TestNormalizePeriod(), analyticsTracker, BillingHandler, paymentRecorder, planManager (+1 more)
 
-### Community 147 - "newJourneyTestRouter"
-Cohesion: 0.27
-Nodes (20): journeyTestJWT(), journeyTestUser(), newJourneyTestRouter(), sampleSession(), sampleTemplate(), TestJourneyHandler_AdvanceSession_AlreadyCompleted_Returns409(), TestJourneyHandler_AdvanceSession_InvalidSessionID_Returns400(), TestJourneyHandler_AdvanceSession_MissingAuth_Returns401() (+12 more)
+### Community 147 - "AuthMiddleware"
+Cohesion: 0.08
+Nodes (50): exportTestJWT(), exportTestUser(), newExportTestRouter(), TestExportHandler_ExportPDF_DefaultPeriod_Returns200(), TestExportHandler_ExportPDF_ExportDataError_Returns500(), TestExportHandler_ExportPDF_MissingAuth_Returns401(), TestExportHandler_ExportPDF_Monthly_Returns200WithPDF(), TestExportHandler_ExportPDF_NoEntries_StillReturns200() (+42 more)
 
-### Community 148 - "newNoteWorkerForTest"
-Cohesion: 0.27
-Nodes (14): NewNoteOCRWorker(), newNoteWorkerForTest(), noteJobPayload(), pendingNoteSession(), TestNoteOCR_AlreadyCompleted_Skips(), TestNoteOCR_EmptyResult_FinalFailureAndImageDeleted(), TestNoteOCR_HappyPath_EncryptsStoresAndDeletesImage(), TestNoteOCR_MaxRetries_DLQAndFinalFailure() (+6 more)
+### Community 148 - "run.mjs"
+Cohesion: 0.08
+Nodes (21): blackboxPath, env, events, output, profile, root, summary, cases (+13 more)
 
 ### Community 150 - "IAPService"
-Cohesion: 0.14
-Nodes (6): IAPService, VerifiedPurchase, fakeIAPVerifier, appleInAppItem, appleVerifyResponse, FCMService
+Cohesion: 0.17
+Nodes (6): IAPService, VerifiedPurchase, IAPConfig, fakeIAPVerifier, appleInAppItem, appleVerifyResponse
 
 ### Community 151 - "newNotesExpansionService"
-Cohesion: 0.17
+Cohesion: 0.15
 Nodes (10): newNotesExpansionService(), TestNotesExpansionClientsLifecycleAndIsolation(), TestNotesExpansionConsentAndValidation(), TestNotesExpansionDefaultSessionDate(), TestNotesExpansionEncryptionAndProjectionFailures(), TestNotesExpansionQueueAndStorage(), TestNotesExpansionRepositoryFailures(), TestNotesExpansionSessionsListsUpdatesAndOwnership() (+2 more)
 
 ### Community 152 - "Ode Mobile ADB Checkpoint"
@@ -1070,9 +1075,9 @@ Nodes (7): Extract Flow, Step 1: Discover the Design System, Step 2: Identify Pa
 Cohesion: 0.21
 Nodes (14): loadContext(), safeRead(), parseTargetOptions(), parseTargetPath(), TargetArgError, __dirname, ensureServerRunning(), globToRegex() (+6 more)
 
-### Community 160 - "init"
-Cohesion: 0.19
-Nodes (19): attachSteerFocusDebug(), attachSteerFocusGuard(), clearSteerFocusRecoverTimer(), focusConfigureInput(), focusSteerChat(), init(), initHighlight(), isInlineEditActive() (+11 more)
+### Community 160 - "doctor.mjs"
+Cohesion: 0.11
+Nodes (14): candidates, chrome, hardFails, HERE, keyWhere, major, rows, softFails (+6 more)
 
 ### Community 161 - "Analysis & Synthesis Instructions"
 Cohesion: 0.11
@@ -1083,7 +1088,7 @@ Cohesion: 0.31
 Nodes (17): doPing(), jwksServer(), mintES256JWT(), mintHS256(), newES256Key(), newJWKSTestRouter(), TestAuth_RequiresExpAndAudience(), TestAuthES256_CacheServesSecondRequestWithoutRefetch() (+9 more)
 
 ### Community 164 - "TTSService"
-Cohesion: 0.22
+Cohesion: 0.21
 Nodes (7): isAzureHDVoice(), isHindiLanguage(), normalizeLanguage(), openAIVoiceFor(), TestTTS_IsAzureHDVoice(), TTSService, ttsStorageClient
 
 ### Community 165 - "entry_analysis"
@@ -1095,8 +1100,8 @@ Cohesion: 0.11
 Nodes (18): APK Rebuild: 2026-10-13, Backend 70-80% Target, Backend Dual 80% Checkpoint (2026-10-15), Batch 1: Infrastructure, Recording, Offline Upload and Transcription, Batch 2: Integration, Authentication and Android Navigation, Batch 3: Navigation Retest and Recorder Cleanup, Batch 4: Reflection, Follow-up Seeds and Check-in Controls, Batch 5: Sharing Mechanics and Real Database Privacy (+10 more)
 
 ### Community 167 - "entries.tsx"
-Cohesion: 0.15
-Nodes (15): EntriesScreen(), EntryCard(), formatDate(), formatDuration(), formatTime(), MoodDot(), styles, entryCardID() (+7 more)
+Cohesion: 0.16
+Nodes (14): EntriesScreen(), EntryCard(), formatDate(), formatDuration(), formatTime(), MoodDot(), styles, entryCardID() (+6 more)
 
 ### Community 168 - "compilerOptions"
 Cohesion: 0.11
@@ -1115,20 +1120,20 @@ Cohesion: 0.22
 Nodes (21): checkColors(), checkElementAIPaletteDOM(), checkElementColors(), checkElementColorsDOM(), checkElementGlowDOM(), checkElementIconTile(), checkElementIconTileDOM(), checkGlow() (+13 more)
 
 ### Community 172 - "The taste floor"
-Cohesion: 0.06
-Nodes (29): 1. Establish the actual brand before art direction, 2. Design the first viewport as a physical composition, 3. Choose the rendering method for the subject, 4. Generate assets for compositing, then inspect the result, 5. Make the entire page specific to its visitor, 6. Art-direct and verify the mobile scene separately, 7. Require visual and functional evidence before delivery, The approved ten-site standard (+21 more)
+Cohesion: 0.17
+Nodes (12): Browser surfaces, Cards, Colour, Depth, Motion, Spacing, States and content, Text over media (+4 more)
 
-### Community 173 - "As"
-Cohesion: 0.10
-Nodes (16): serviceError(), NewJourneyHandler(), NewWaitlistHandler(), TestWaitlistHTTP(), TestWaitlistPublicRateLimit(), WaitlistService, NewWaitlistService(), TestWaitlistHoneypotAndFailure() (+8 more)
+### Community 173 - "NewWaitlistService"
+Cohesion: 0.33
+Nodes (6): TestWaitlistHTTP(), TestWaitlistPublicRateLimit(), NewWaitlistService(), TestWaitlistHoneypotAndFailure(), TestWaitlistValidationAndNormalization(), waitlistRecorder
 
 ### Community 174 - "dependencies"
-Cohesion: 0.12
-Nodes (16): date-fns, js-cookie, react-dom, recharts, @types/three, dependencies, axios@^1.7.2, date-fns@^3.6.0 (+8 more)
+Cohesion: 0.11
+Nodes (18): date-fns, js-cookie, motion, react-dom, recharts, @types/three, dependencies, axios@^1.7.2 (+10 more)
 
-### Community 175 - "critique-storage.mjs"
-Cohesion: 0.32
-Nodes (11): kebab(), listSnapshotsForSlug(), main(), nowFilenameStamp(), parseFrontmatter(), readLatestSnapshot(), readTrend(), serializeFrontmatter() (+3 more)
+### Community 175 - "settings.tsx"
+Cohesion: 0.13
+Nodes (19): AGE_RANGE_LABELS, formatHour(), GOAL_META, GOALS_LIST, initials(), NUDGE_HOURS, PLAN_LABELS, SettingRow() (+11 more)
 
 ### Community 176 - "healthcheck"
 Cohesion: 0.14
@@ -1154,25 +1159,25 @@ Nodes (14): createLiveBrowserSessionState(), clearHandled(), clearScrollY(), cle
 Cohesion: 0.12
 Nodes (16): 1. Skill Meta, 2.1 Swiss Industrial Print, 2.2 Tactical Telemetry & CRT Terminal, 2. Visual Archetypes, 3.1 Macro-Typography (Structural Headers), 3.2 Micro-Typography (Data & Telemetry), 3.3 Textural Contrast (Artistic Disruption), 3. Typographic Architecture (+8 more)
 
-### Community 183 - "NewAuthService"
-Cohesion: 0.22
-Nodes (17): newFakeUserStore(), TestLogin_CorrectPassword_ReturnsUserAndToken(), TestLogin_EmptyPassword_ReturnsError(), TestLogin_LocksAccountAfterRepeatedFailures(), TestLogin_NoPasswordHash_ReturnsError(), TestLogin_SameErrorMessageForWrongPasswordAndUnknownEmail(), TestLogin_SuccessResetsFailedAttemptCounter(), TestLogin_UnknownEmail_ReturnsError() (+9 more)
+### Community 183 - "captureElementToBlob"
+Cohesion: 0.12
+Nodes (20): averageRgb01(), captureChromeNodes(), captureElementFromRenderedAncestor(), captureElementToBlob(), compileShader(), cssColorToRgb01(), dominantRgb01(), findBackdropAncestor() (+12 more)
 
 ### Community 184 - "users"
 Cohesion: 0.16
 Nodes (13): idx_users_email, idx_users_supabase_id, users, conversation_messages, conversations, nudges, trg_conversations_updated_at, trg_entries_search_vector (+5 more)
 
 ### Community 185 - "Medium"
-Cohesion: 0.12
-Nodes (17): M10. The therapist-notes master key silently falls back to a key derived from the JWT secret, M12. B2B self-join has no invite or domain check, and the seat check is racy, M13. Therapy voice keys are not bound to the user or session, M14. Purchasing a pass discards remaining paid time, M15. A share-link passcode can be brute-forced over the link lifetime, and the passcode travels in the URL, M16. AI replies stored as TTS audio are never deleted, M17. Raw model output, which contains user content, is copied into errors, the DB and Sentry, M18. The therapist portal stores the bearer token in a JS-readable cookie and has no CSP (+9 more)
+Cohesion: 0.06
+Nodes (32): fetchJWKS(), newJWKSCache(), NotesOCROutput, isRetryableError(), stubNotesOCR(), buildDeEscalationPrompt(), buildNoteOCRSystemPrompt(), M10. The therapist-notes master key silently falls back to a key derived from the JWT secret (+24 more)
 
 ### Community 186 - "adapt.md"
 Cohesion: 0.08
 Nodes (25): Assess Adaptation Challenge, Breakpoints: Content-Driven, Content Adaptation, Desktop Adaptation (Mobile → Desktop), Detect Input Method, Not Just Screen Size, Email Adaptation (Web → Email), Implement Adaptations, Layout Adaptation Patterns (+17 more)
 
-### Community 187 - "newExportTestRouter"
-Cohesion: 0.39
-Nodes (12): exportTestJWT(), exportTestUser(), newExportTestRouter(), TestExportHandler_ExportPDF_DefaultPeriod_Returns200(), TestExportHandler_ExportPDF_ExportDataError_Returns500(), TestExportHandler_ExportPDF_MissingAuth_Returns401(), TestExportHandler_ExportPDF_Monthly_Returns200WithPDF(), TestExportHandler_ExportPDF_NoEntries_StillReturns200() (+4 more)
+### Community 187 - "Conflict"
+Cohesion: 0.17
+Nodes (8): NewTherapyHandler(), TestErrorHandler_LastErrorWins(), TestValidPersona(), ValidPersona(), Conflict(), TherapyHandler, therapyPresigner, therapyUserGetter
 
 ### Community 188 - "Handle `generate`"
 Cohesion: 0.11
@@ -1197,10 +1202,6 @@ Nodes (16): browserDesignSystemConfig(), browserFindingsFromMap(), browserPrimar
 ### Community 193 - "Animation Standards Reference"
 Cohesion: 0.12
 Nodes (16): Accessibility, Animation Standards Reference, Asymmetric timing, Cohesion, Debugging (recommend in reviews when feel is uncertain), Duration, Easing, Gestures & drag (+8 more)
-
-### Community 194 - "streakTestRouter"
-Cohesion: 0.44
-Nodes (10): streakTestJWT(), streakTestRouter(), streakTestUser(), TestGetStreak_IncludesFreezeCount(), TestUseFreeze_InvalidDateFormatReturns400(), TestUseFreeze_MissingAuthReturns401(), TestUseFreeze_MissingBodyReturns400(), TestUseFreeze_NoFreezesRemainingReturns409() (+2 more)
 
 ### Community 195 - "buildPDF"
 Cohesion: 0.38
@@ -1235,11 +1236,11 @@ Cohesion: 0.20
 Nodes (15): blendRgba(), clampByte(), firstCssUrl(), getLayerValue(), loadVisualContrastImage(), parseObjectPosition(), parsePositionPair(), parsePositionToken() (+7 more)
 
 ### Community 203 - "createLiveBrowserDomHelpers"
-Cohesion: 0.19
-Nodes (10): createLiveBrowserDomHelpers(), cssId(), liveUiRoot(), makeFrozenAnchor(), own(), pickable(), rectIsUsableAnchor(), uiAppend() (+2 more)
+Cohesion: 0.09
+Nodes (22): collectEditableTextRows(), visit(), copyEditContainerContext(), copyEditLeafContext(), documentRefForElement(), createLiveBrowserDomHelpers(), cssId(), liveUiRoot() (+14 more)
 
 ### Community 204 - "Worldflight: the continuous-world page mode"
-Cohesion: 0.13
+Cohesion: 0.14
 Nodes (14): 1. The markup, 2. The scroll track, 3. The seam, 4. The copy contract, 5. The route rail, 6. The seam law for assets, 7. Loading, 7b. The spacer is sized once, at mount (+6 more)
 
 ### Community 205 - "The eight"
@@ -1251,8 +1252,8 @@ Cohesion: 0.13
 Nodes (14): 1. Visual Theme & Atmosphere, 2. Color Palette & Roles, 3. Typography Rules, 4. Component Stylings, 5. Hero Section, 6. Layout Principles, 7. Responsive Rules, 8. Motion & Interaction (Code-Phase Intent) (+6 more)
 
 ### Community 207 - "newAPI"
-Cohesion: 0.12
-Nodes (26): NewEntryService(), NewUserService(), TestIntegration_RedisDeadLetterAdminOps(), TestIntegration_RedisQueueFIFOAndDeadLetters(), New(), TestBlackboxAccountEntries(), TestBlackboxConsent(), TestBlackboxConversationOwnership() (+18 more)
+Cohesion: 0.08
+Nodes (42): newFakeUserStore(), TestLogin_CorrectPassword_ReturnsUserAndToken(), TestLogin_EmptyPassword_ReturnsError(), TestLogin_LocksAccountAfterRepeatedFailures(), TestLogin_NoPasswordHash_ReturnsError(), TestLogin_SameErrorMessageForWrongPasswordAndUnknownEmail(), TestLogin_SuccessResetsFailedAttemptCounter(), TestLogin_UnknownEmail_ReturnsError() (+34 more)
 
 ### Community 208 - "env"
 Cohesion: 0.26
@@ -1290,9 +1291,9 @@ Nodes (12): client_therapist_links, idx_client_therapist_client, idx_client_ther
 Cohesion: 0.14
 Nodes (13): Core features, Emotional goal system, Ode — AI Design Prompts, Overall tone and feel, Part A — Public Product Website, Part B — Therapist Portal (logged-in area), PROMPT 1 — Mobile App, PROMPT 2 — Product Website (with Therapist Portal) (+5 more)
 
-### Community 218 - "High"
-Cohesion: 0.09
-Nodes (21): C1. Claude's own crisis flag (`{"crisis": true}`) is silently discarded, so the entry is stored as a normal, empty reflection, C2. `POST /auth/register` reactivates any soft-deleted account by email, with no verification, so anyone can take over a deleted user's full journal history, C3. B2B team-mood dashboard has no minimum group size, so HR admins can read an individual employee's mood, Critical, Full Codebase Review — 2026-10-19, H10. Concurrency bypasses the therapy layered-crisis policy, and a crisis-stopped session can be "ended" back to `completed`, H11. IAP: paying users can end up charged with no plan; nothing re-processes unfinished purchases, H12. Apple verification accepts receipts from other apps and sandbox receipts in production (+13 more)
+### Community 218 - "Load"
+Cohesion: 0.24
+Nodes (11): env(), getEnv(), Load(), mustBeValidURL(), parseBool(), parseDuration(), parseInt(), requireEnv() (+3 more)
 
 ### Community 219 - "maestro/config.yaml"
 Cohesion: 0.14
@@ -1307,16 +1308,16 @@ Cohesion: 0.29
 Nodes (13): annualReviewJWT(), annualReviewTestRouter(), sampleAnnualReview(), TestGetLatestAnnualReview_FreePlanReturns403(), TestGetLatestAnnualReview_MissingAuthReturns401(), TestGetLatestAnnualReview_NoneReturns404(), TestGetLatestAnnualReview_RepoErrorReturns500(), TestGetLatestAnnualReview_Returns200() (+5 more)
 
 ### Community 222 - ".Screen"
-Cohesion: 0.14
-Nodes (14): TestCrisisResponse_ExportedWrapper_MatchesInternal(), ambiguousMatch(), buildCrisisResponse(), CrisisResponse(), excerptAround(), firstWord(), isWordByte(), normalizeForCrisis() (+6 more)
+Cohesion: 0.07
+Nodes (28): TestCrisisResponse_ExportedWrapper_MatchesInternal(), ambiguousMatch(), buildCrisisResponse(), CrisisResponse(), excerptAround(), firstWord(), isWordByte(), normalizeForCrisis() (+20 more)
 
 ### Community 223 - "therapy_sessions"
 Cohesion: 0.24
 Nodes (10): idx_therapy_messages_session, idx_therapy_sessions_status, idx_therapy_sessions_user, therapy_session_messages, therapy_sessions, uq_therapy_messages_reply_to, uq_therapy_messages_request, idx_therapy_credit_ledger_transaction (+2 more)
 
-### Community 224 - "check-qa-pipeline.mjs"
-Cohesion: 0.10
-Nodes (15): argv, CHROME, { chromium }, URL, auth, backend, check(), config (+7 more)
+### Community 224 - "New"
+Cohesion: 0.29
+Nodes (10): AudioKey(), NewStorageService(), expansionSignedURL(), expansionStorageService(), TestStorageExpansionServiceErrors(), TestStorageExpansionServiceIO(), TestStorageExpansionServicePresignKeys(), New() (+2 more)
 
 ### Community 225 - "4. DESIGN ENGINEERING DIRECTIVES (Bias Correction)"
 Cohesion: 0.17
@@ -1334,12 +1335,12 @@ Nodes (11): Accessibility Resilience, Assess Hardening Needs, Edge Cases & Bound
 Cohesion: 0.18
 Nodes (12): applyConfigSource(), applyDetectorConfigSource(), cloneDefaultConfig(), detectorSection(), hookSection(), ignoreValueFilesKey(), mergeIgnoreValues(), numberOr() (+4 more)
 
-### Community 229 - "deleteAccount"
-Cohesion: 0.27
-Nodes (7): TestDeleteAccount_NoStorage(), TestDeleteAccount_RemovesRowsThenStoragePrefixes(), TestDeleteAccount_RowDeleteFails_StorageUntouched(), TestDeleteAccount_StorageFailure_StillSucceeds(), deleteAccount(), accountStore, objectPrefixDeleter
+### Community 229 - "FCMService"
+Cohesion: 0.24
+Nodes (6): NewFCMService(), TestFCM_GetAccessToken_ErrorIsSticky(), TestFCM_GetAccessToken_InvalidCredentials(), TestFCM_SendToToken_SkipsWhenNotConfigured(), FCMConfig, FCMService
 
 ### Community 231 - ".GenerateChapterSummary"
-Cohesion: 0.36
+Cohesion: 0.39
 Nodes (7): ChapterSummaryOutput, TestChapterSummaryPrompts_ContainInputFields(), stubChapterSummary(), buildChapterSummarySystemPrompt(), buildChapterSummaryUserPrompt(), ChapterSummaryPromptInput, fakeChapterSummarizer
 
 ### Community 232 - "iOS Launch Checklist (App Store)"
@@ -1391,8 +1392,8 @@ Cohesion: 0.27
 Nodes (11): dt(), er(), fe(), ft(), jt(), k(), Kt(), tr() (+3 more)
 
 ### Community 244 - "check-qa-account.mjs"
-Cohesion: 0.07
-Nodes (19): args, buildWeights(), hashUnit(), pickSeed(), seed, SEEDS, weightedPick(), modes (+11 more)
+Cohesion: 0.11
+Nodes (12): args, buildWeights(), hashUnit(), pickSeed(), seed, SEEDS, weightedPick(), modes (+4 more)
 
 ### Community 245 - "General rules"
 Cohesion: 0.18
@@ -1407,12 +1408,12 @@ Cohesion: 0.18
 Nodes (11): 1. The feeling curve, 2. The peak, 3. The tell-someone test, 4. Being in it, not watching it, 5. Pacing as emotion, 6. The feel check, The emotion axis, Worked curve: a canned drink brand (+3 more)
 
 ### Community 248 - "Verify"
-Cohesion: 0.15
-Nodes (13): 2026-08-23: iOS clip priming hardened; real-device diagnostic added, Ask what differs before asking what's broken, Failures worth knowing about, Known limitations of the contrast pass, Ship the diagnostic with the site, The harness will photograph the wrong site without telling you, The manual passes, The phone is a different machine (+5 more)
+Cohesion: 0.29
+Nodes (7): Failures worth knowing about, Known limitations of the contrast pass, The harness will photograph the wrong site without telling you, The scrim has to be a SIBLING of the copy, never a child, Verify, What the harness cannot tell you, What the harness reports
 
 ### Community 249 - "dlqError"
-Cohesion: 0.39
-Nodes (4): dlqItemID(), NewAdminHandler(), AdminHandler, dlqAdmin
+Cohesion: 0.33
+Nodes (5): dlqError(), dlqItemID(), NewAdminHandler(), AdminHandler, dlqAdmin
 
 ### Community 250 - "WeeklyReviewOutput"
 Cohesion: 0.35
@@ -1462,9 +1463,9 @@ Nodes (9): 1. PYTHON-DRIVEN TRUE RANDOMIZATION (BREAKING THE LOOP), 2. AIDA STRU
 Cohesion: 0.20
 Nodes (10): 22. STYLE VARIATION ENGINE, Decorative Asset Set, Image Art Direction Bias, Motion-Implied Language, Palette Logic, Signature Component Set, Structure Bias, Texture / Surface Treatment (+2 more)
 
-### Community 262 - "ConversationService"
-Cohesion: 0.39
-Nodes (7): NewConversationHandler(), ConversationService, NewConversationService(), AnalysisStoreReader, EntryStoreReader, ConversationHandler, crisisScreener
+### Community 262 - "Assets"
+Cohesion: 0.22
+Nodes (9): Assets, Camera moves, Encoding, How many assets, Portrait, Real footage the client already has, Seam locking, if you actually need a chain, Stills (+1 more)
 
 ### Community 263 - "Craft Flow"
 Cohesion: 0.20
@@ -1478,9 +1479,9 @@ Nodes (10): Anti-Patterns Verdict, Design Health Score, Generate Combined Critiq
 Cohesion: 0.20
 Nodes (9): Color, Components, Layout, Motion, Product bans (on top of the shared absolute bans), Product permissions, Product register, The product slop test (+1 more)
 
-### Community 266 - "summarize-ui.mjs"
-Cohesion: 0.40
-Nodes (5): commands, directory, scan(), selector(), stats
+### Community 266 - "Premium hero depth"
+Cohesion: 0.22
+Nodes (9): Acceptance, Approved example: Sonder Studio, Art-direct mobile separately, Choreograph restrained motion, Further approved examples, Plan the depth before generating assets, Premium hero depth, Prepare real compositing assets (+1 more)
 
 ### Community 267 - "normalizeIgnoreValueEntries"
 Cohesion: 0.36
@@ -1499,11 +1500,11 @@ Cohesion: 0.20
 Nodes (9): 1. Protocol Overview, 2. Absolute Negative Constraints (Banned Elements), 3. Typographic Architecture, 4. Color Palette (Warm Monochrome + Spot Pastels), 5. Component Specifications, 6. Iconography & Imagery Directives, 7. Subtle Motion & Micro-Animations, 8. Execution Protocol (+1 more)
 
 ### Community 271 - ".UpdateMe"
-Cohesion: 0.40
+Cohesion: 0.33
 Nodes (3): NewUserHandler(), IsValidVoiceLanguage(), UserHandler
 
 ### Community 272 - "NewAnalyticsService"
-Cohesion: 0.29
+Cohesion: 0.31
 Nodes (9): AnalyticsService, NewAnalyticsService(), TestAnalytics_Track_AnonymousEvent_NilUserID(), TestAnalytics_Track_NilPropsBecomesEmptyMap(), TestAnalytics_Track_NilRepo_DoesNotPanic(), TestAnalytics_Track_NilService_DoesNotPanic(), TestAnalytics_Track_RepoError_DoesNotPanic(), TestAnalytics_Track_StoresEvent() (+1 more)
 
 ### Community 273 - "newInsightFixture"
@@ -1511,8 +1512,8 @@ Cohesion: 0.24
 Nodes (10): NewConnectionInsightService(), newInsightFixture(), TestConnectionInsight_AtThreshold_ProducesThirdTimeInsight(), TestConnectionInsight_BelowThreshold_ReturnsEmpty(), TestConnectionInsight_LowercasesAndTrimsTopics(), TestConnectionInsight_NoTopics_ReturnsEmpty(), TestConnectionInsight_PicksMostRecurrentTopic(), TestConnectionInsight_RepoError_Propagates() (+2 more)
 
 ### Community 274 - "buildPersonaBlock"
-Cohesion: 0.08
-Nodes (24): buildPersonaBlock(), buildPersonaBlock_CBT(), buildPersonaBlock_Comforting(), buildPersonaBlock_Mindful(), buildPersonaBlock_Rational(), buildTherapyModeSystemPrompt(), snapshotToPromptContext(), TestTherapy_NarratedOpening_AbsentOnFirstSession() (+16 more)
+Cohesion: 0.07
+Nodes (27): buildPersonaBlock(), buildPersonaBlock_CBT(), buildPersonaBlock_Comforting(), buildPersonaBlock_Mindful(), buildPersonaBlock_Rational(), buildTherapyModeSystemPrompt(), snapshotToPromptContext(), TestTherapy_NarratedOpening_AbsentOnFirstSession() (+19 more)
 
 ### Community 275 - "postgres"
 Cohesion: 0.20
@@ -1542,9 +1543,9 @@ Nodes (9): appId, env, CLIENT_NAME, EMAIL_THERAPIST, PASSWORD_THERAPIST, SESSION
 Cohesion: 0.40
 Nodes (4): Answer, Outcome, Q: Remove the unsupported 180-day retention remark and verify the privacy policy does not promise individual-entry deletion or configurable retention, Source Nodes
 
-### Community 282 - "buildWindDownInstruction"
-Cohesion: 0.50
-Nodes (4): buildWindDownInstruction(), TestTherapy_WindDown_PromptIncludesTimeRemaining(), TestTherapy_WindDown_SubTenMinuteInstructions(), TestTherapy_WindDown_SubTwoMinuteInstructions()
+### Community 282 - "newProdBillingTherapyService"
+Cohesion: 0.36
+Nodes (9): newProdBillingTherapyService(), startWithPlan(), TestTherapyCredits_CreateFailure_KeepsCredit(), TestTherapyCredits_FreeSessionsNeverConsumeCredits(), TestTherapyCredits_LastCreditSpentThenPaymentRequired(), TestTherapyCredits_NoCredit_Returns402_NoSessionCreated(), TestTherapyCredits_PaidSession_ConsumesOneCredit_StandalonePrice(), TestTherapyCredits_ProBeyondAllowance_ConsumesCreditAtMemberPrice() (+1 more)
 
 ### Community 283 - "tailwindcss"
 Cohesion: 0.50
@@ -1565,6 +1566,10 @@ Nodes (9): 1. The Wall of Options, 2. The Memory Bridge, 3. The Hidden Navigatio
 ### Community 287 - "qt"
 Cohesion: 0.31
 Nodes (9): de(), Ie(), Lt(), Mt(), oe(), Ot(), qt(), Re() (+1 more)
+
+### Community 288 - "The approved ten-site standard"
+Cohesion: 0.25
+Nodes (8): 1. Establish the actual brand before art direction, 2. Design the first viewport as a physical composition, 3. Choose the rendering method for the subject, 4. Generate assets for compositing, then inspect the result, 5. Make the entire page specific to its visitor, 6. Art-direct and verify the mobile scene separately, 7. Require visual and functional evidence before delivery, The approved ten-site standard
 
 ### Community 289 - "MoodHandler"
 Cohesion: 0.27
@@ -1598,6 +1603,10 @@ Nodes (8): CI, E2E fast path (skip onboarding + sign-in), Ode — Maestro E2E Te
 Cohesion: 0.22
 Nodes (8): Accessibility & Inclusion, Anti-references, Brand Personality, Design Principles, Product, Product Purpose, Register, Users
 
+### Community 297 - ".TeamMood"
+Cohesion: 0.25
+Nodes (6): emailDomain(), NewB2BHandler(), sameEmailDomain(), suppressSmallGroups(), weightedAvg(), B2BHandler
+
 ### Community 298 - "9. AI TELLS (Forbidden Patterns)"
 Cohesion: 0.25
 Nodes (8): 9.A Visual & CSS, 9. AI TELLS (Forbidden Patterns), 9.B Typography, 9.C Layout & Spacing, 9.D Content & Data ("Jane Doe" Effect), 9.E External Resources & Components, 9.F Production-Test Tells (banned outright), 9.G EM-DASH BAN (the single most-violated Tell)
@@ -1622,9 +1631,9 @@ Nodes (8): 1. Impatient Power User: "Alex", 2. Confused First-Timer: "Jordan", 3
 Cohesion: 0.32
 Nodes (8): checkElementTextOverflowDOM(), classSelector(), clippedByInset(), clippedByRect(), expandBoxShorthand(), firstMetricLengthPx(), isScreenReaderOnlyTextStyle(), metricLengthPx()
 
-### Community 304 - "jwksCache"
-Cohesion: 0.39
-Nodes (4): fetchJWKS(), newJWKSCache(), M2. A JWKS refresh under a global write lock, with no timeout, can stall all ES256 auth, jwksCache
+### Community 304 - "Approved website redesign — 20 October 2026"
+Cohesion: 0.29
+Nodes (6): Approved website redesign — 20 October 2026, Deployment, Journal journey and launch waitlist (26 October 2026), Portal behavior, Responsive follow-up — 20 October 2026, Verification
 
 ### Community 305 - "Backend Therapist Data Checkpoint"
 Cohesion: 0.25
@@ -1690,13 +1699,21 @@ Nodes (7): Cognitive Load Assessment, Cognitive Load Checklist, Extraneous Load:
 Cohesion: 0.33
 Nodes (7): checkRepeatedSectionKickers(), checkRepeatedSectionKickersDOM(), checkRepeatedSectionKickersFromDoc(), cleanInlineText(), collectRepeatedSectionKickerCandidates(), isRepeatedKickerCandidate(), isRepeatedKickerCardContext()
 
-### Community 321 - "resolveLiveInjectionAnchor"
-Cohesion: 0.62
-Nodes (7): elementMatchesOriginalMarkup(), findLiveElementForOriginalMarkup(), findLiveElementFromAnchorSnapshot(), isUsableInjectionAnchor(), normalizeElementClassName(), parseOriginalMarkupElement(), resolveLiveInjectionAnchor()
+### Community 321 - "acceptedDomAlreadyClean"
+Cohesion: 0.53
+Nodes (6): acceptedDomAlreadyClean(), ensureAcceptedDomClean(), findAcceptedRuntimeWrappers(), reloadAfterMissingAcceptedDom(), restoreAcceptedDomFromSnapshot(), scheduleAcceptCleanup()
 
-### Community 324 - "NotesOCROutput"
-Cohesion: 0.16
-Nodes (11): NotesOCROutput, isRetryableError(), stubNotesOCR(), buildDeEscalationPrompt(), buildNoteOCRSystemPrompt(), M11. Gaps in ADR-003 and ADR-020: prompts defined outside `prompts.go`, and prompts without the injection guard, visionContentPart, visionImageURL (+3 more)
+### Community 322 - "Storage Coverage Expansion"
+Cohesion: 0.33
+Nodes (5): Behaviors For Parent Verification, Scope, Storage Coverage Expansion, Test Coverage Scope, Verification
+
+### Community 323 - "AuthService"
+Cohesion: 0.50
+Nodes (3): NewAuthHandler(), AuthService, AuthHandler
+
+### Community 324 - "NewWaitlistHandler"
+Cohesion: 0.60
+Nodes (3): NewWaitlistHandler(), WaitlistHandler, waitlistJoiner
 
 ### Community 326 - "services"
 Cohesion: 0.29
@@ -1713,6 +1730,10 @@ Nodes (7): command, container_name, image, ports, restart, volumes, redis
 ### Community 329 - "DreamLog Architecture"
 Cohesion: 0.29
 Nodes (4): DreamLog Architecture, Authentication Architecture, Request Flow Pipeline, Worker Concurrency & Scaling
+
+### Community 330 - "Q: check why paperclip ai api is failing"
+Cohesion: 0.50
+Nodes (3): Answer, Outcome, Q: check why paperclip ai api is failing
 
 ### Community 331 - "Backend White-Box and Black-Box Checkpoint"
 Cohesion: 0.29
@@ -1767,8 +1788,8 @@ Cohesion: 0.33
 Nodes (5): Appending a row, Fingerprints, The registry, What is taken, Worked example
 
 ### Community 345 - "EntryHandler"
-Cohesion: 0.31
-Nodes (4): NewEntryHandler(), EntryHandler, entryQuotaChecker, storageUploader
+Cohesion: 0.24
+Nodes (8): NewEntryHandler(), quotaError(), serviceError(), InternalErr(), TestInternalErr_CarriesCauseWithoutLeakingIt(), EntryHandler, entryQuotaChecker, storageUploader
 
 ### Community 346 - ".GetCard"
 Cohesion: 0.47
@@ -1964,28 +1985,31 @@ Nodes (4): ITSAppUsesNonExemptEncryption, NSHealthUpdateUsageDescription, NSMicr
 
 ## Knowledge Gaps
 - **22 isolated node(s):** `github.com/dreamlog/backend`, `apiHarness`, `ADR-0005`, `expo/tsconfig.base`, `Pattern Radar` (+17 more)
-  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 2780 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
-- **129 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 2784 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
+- **132 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Work-memory lessons
 
 **Preferred sources** — corroborated by past sessions; start here.
-- `Audio Deletion Policy` (2× useful, score=1.999835288)
+- `Audio Deletion Policy` (2× useful, score=1.953789595)
+
+**Known dead ends** — questions that led nowhere; don't re-derive.
+- "check why paperclip ai api is failing"
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `C1. Claude's own crisis flag (`{"crisis": true}`) is silently discarded, so the entry is stored as a normal, empty reflection` connect `High` to `ClaudeService`, `settings.tsx`, `NewClaudeService`?**
+- **Why does `C1. Claude's own crisis flag (`{"crisis": true}`) is silently discarded, so the entry is stored as a normal, empty reflection` connect `NewClaudeService` to `ClaudeService`, `testIDs.ts`?**
   _High betweenness centrality (0.216) - this node is a cross-community bridge._
 - **What connects `github.com/dreamlog/backend`, `apiHarness`, `ADR-0005` to the rest of the system?**
   _22 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `testing.T` be split into smaller, more focused modules?**
-  _Cohesion score 0.01147396293027361 - nodes in this community are weakly interconnected._
-- **Why does `crisis()` connect `settings.tsx` to `High`?**
+  _Cohesion score 0.012193404860465771 - nodes in this community are weakly interconnected._
+- **Why does `crisis()` connect `testIDs.ts` to `session.tsx`, `NewClaudeService`?**
   _High betweenness centrality (0.216) - this node is a cross-community bridge._
-- **Should `github.com/google/uuid.UUID` be split into smaller, more focused modules?**
-  _Cohesion score 0.02448051948051948 - nodes in this community are weakly interconnected._
-- **Why does `TestAnalyzeEntry_CrisisJSON()` connect `NewClaudeService` to `billing_test.go`, `testing.T`, `High`?**
-  _High betweenness centrality (0.117) - this node is a cross-community bridge._
 - **Should `context.Context` be split into smaller, more focused modules?**
-  _Cohesion score 0.018535334650926768 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.027659574468085105 - nodes in this community are weakly interconnected._
+- **Why does `TestAnalyzeEntry_CrisisJSON()` connect `NewClaudeService` to `billing_test.go`, `testing.T`?**
+  _High betweenness centrality (0.117) - this node is a cross-community bridge._
+- **Should `github.com/google/uuid.UUID` be split into smaller, more focused modules?**
+  _Cohesion score 0.02393684746625923 - nodes in this community are weakly interconnected._

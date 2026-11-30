@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-10-27T05:43:10.618280+00:00",
+  "generated_at": "2026-10-28T05:54:57.551378+00:00",
   "nodes": {
     "backend_internal_services_account_delete_test": {
       "code_fingerprint": "720cf11571908432462d9f5faed52e11aae8ae191ee678cfac233aaec6956e97",
@@ -12,7 +12,7 @@
           "q": "check code base for retention and deletion and tell me what we are doing in the code"
         }
       ],
-      "score": 0.999854466,
+      "score": 0.976833074,
       "source_file": "backend/internal/services/account_delete_test.go",
       "status": "tentative",
       "uses": 1
@@ -28,7 +28,7 @@
           "q": "check code base for retention and deletion and tell me what we are doing in the code"
         }
       ],
-      "score": 0.999854466,
+      "score": 0.976833074,
       "source_file": "backend/migrations/000001_init.up.sql",
       "status": "tentative",
       "uses": 1
@@ -44,7 +44,7 @@
           "q": "Remove the unsupported 180-day retention remark and verify the privacy policy does not promise individual-entry deletion or configurable retention"
         }
       ],
-      "score": 0.999980822,
+      "score": 0.976956521,
       "source_file": "docs/legal/PRIVACY_POLICY.md",
       "status": "tentative",
       "uses": 1
@@ -65,7 +65,7 @@
           "q": "check code base for retention and deletion and tell me what we are doing in the code"
         }
       ],
-      "score": 1.999835288,
+      "score": 1.953789595,
       "source_file": "docs/legal/PRIVACY_POLICY.md",
       "status": "preferred",
       "uses": 2
@@ -81,7 +81,7 @@
           "q": "check code base for retention and deletion and tell me what we are doing in the code"
         }
       ],
-      "score": 0.999854466,
+      "score": 0.976833074,
       "source_file": "backend/pkg/storage/s3.go",
       "status": "tentative",
       "uses": 1
@@ -97,7 +97,7 @@
           "q": "check code base for retention and deletion and tell me what we are doing in the code"
         }
       ],
-      "score": 0.999854466,
+      "score": 0.976833074,
       "source_file": "backend/internal/workers/transcription.go",
       "status": "tentative",
       "uses": 1

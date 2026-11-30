@@ -14,8 +14,10 @@ Legend: ✅ done · 🔴 blocker (build fails or store rejects) · 🟡 required
 - ✅ Therapy pricing screen is Pro-only for v1 — the unbuyable pay-per-use "Single Session" card is hidden
   (`app/therapy/pricing.tsx`; Maestro flow 11 updated). Re-add when a session SKU is wired through IAP
 - ✅ Privacy Policy + Terms links added to Settings → Privacy (point at https://dreamlog.app/privacy|terms)
-- ✅ `app.json`: `ios.googleServicesFile` reference added + Google Sign-In `iosUrlScheme` **placeholder** added —
-  you must replace `REPLACE_WITH_IOS_OAUTH_CLIENT_ID` with the real iOS OAuth client and drop in the real plist
+- ✅ `app.json`: `ios.googleServicesFile` reference added; Google Sign-In `iosUrlScheme` now holds the real iOS OAuth
+  client (commit acd2d00). You still need to drop in the real `GoogleService-Info.plist`.
+  Google login itself runs through Supabase in a browser (`handleGoogleSignIn` in `app/auth.tsx`), not the native SDK,
+  so no further iOS Google setup is needed.
 - ✅ CI test gate added (`.github/workflows/test.yml`): `go vet` + `go test -race` + mobile/portal `tsc --noEmit`
 - ✅ `therapist-portal/out/` + `.firebase/` untracked and gitignored; `mobile/GoogleService-Info.plist` pre-gitignored
 - ✅ Store submission content drafted: `docs/STORE_SUBMISSION.md` (descriptions, App Review notes,
@@ -27,8 +29,9 @@ Legend: ✅ done · 🔴 blocker (build fails or store rejects) · 🟡 required
 **Only you can do (accounts/dashboards) — in order:**
 1. Apple Developer enrollment ($99/yr) — start first, 1–2 day approval blocks everything
 2. Firebase console: add iOS app → put `GoogleService-Info.plist` in `mobile/` · create + upload APNs key
-3. Google Cloud console: iOS OAuth client → replace the `iosUrlScheme` placeholder in `app.json`
-4. Supabase dashboard: enable the Apple auth provider
+3. ~~Google Cloud console: iOS OAuth client~~ — done, already in `app.json` (commit acd2d00)
+4. Supabase dashboard: enable the Apple auth provider (bundle ID in "Client IDs"; no Services ID or secret key
+   needed for native app sign-in) and check `…/auth/callback` is in Auth → URL Configuration → Redirect URLs
 5. App Store Connect: app record, 4 IAP products, grab `APPLE_SHARED_SECRET`
 6. Railway env vars (API + worker): `APPLE_SHARED_SECRET`, `GOOGLE_PLAY_CREDENTIALS_JSON`,
    `FCM_CREDENTIALS_JSON`/`FCM_PROJECT_ID`, `SENTRY_DSN`, real `ANTHROPIC_API_KEY`, etc. (§7)
@@ -72,10 +75,9 @@ Legend: ✅ done · 🔴 blocker (build fails or store rejects) · 🟡 required
 
 ## 4. Auth providers 🔴
 
-- [ ] 🔴 **Supabase: enable the Apple provider** (Dashboard → Authentication → Providers → Apple, bundle `com.talktoode.app`) — the Apple button errors until this is on
-- [ ] 🔴 **Google Sign-In on iOS**: create an iOS OAuth client in Google Cloud Console, then replace the
-      `iosUrlScheme` **placeholder** (`REPLACE_WITH_IOS_OAUTH_CLIENT_ID`) in `app.json` with the real value —
-      plugin config scaffolded 2026-07-20; Google sign-in **crashes on iOS** until the real client ID is in
+- [ ] 🔴 **Supabase: enable the Apple provider** (Dashboard → Authentication → Providers → Apple, put bundle `com.talktoode.app` in "Client IDs") — the Apple button errors until this is on. A Services ID and secret key are only needed for web/Android Apple sign-in, which Ode doesn't offer.
+- [ ] 🟡 Check `…/auth/callback` is listed in Supabase → Auth → URL Configuration → Redirect URLs (Google login uses the browser flow on iOS and Android alike)
+- [x] **Google Sign-In on iOS**: `iosUrlScheme` in `app.json` holds the real iOS OAuth client (commit acd2d00). Nothing left to do.
 
 ## 5. Payments (IAP) 🔴
 

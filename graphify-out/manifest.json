@@ -5404,5 +5404,17 @@
     "seen": 1793105497.725055,
     "ast_hash": "e4bc7b20289f98039c97735ab96383df",
     "semantic_hash": ""
+  },
+  "scripts/start-paperclip-local.ps1": {
+    "mtime": 1793170583.0481153,
+    "seen": 1793170781.33834,
+    "ast_hash": "afe49f849ae07884b66690099a16c115",
+    "semantic_hash": ""
+  },
+  "graphify-out/memory/query_20261028_060116_326785d7_check_why_paperclip_ai_api_is_failing.md": {
+    "mtime": 1793167276.0276253,
+    "seen": 1793170781.3425672,
+    "ast_hash": "7eb93b3881251094e8169cc6a806bc14",
+    "semantic_hash": ""
   }
 }

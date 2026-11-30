@@ -61,6 +61,11 @@
     }
   },
   "submit": {
-    "production": {}
+    "production": {
+      "android": {
+        "applicationId": "com.talktoode.app",
+        "track": "internal"
+      }
+    }
   }
 }

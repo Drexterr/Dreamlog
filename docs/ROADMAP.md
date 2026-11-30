@@ -429,7 +429,7 @@ One codebase ships to both stores via EAS — no separate iOS app. Shared `versi
 
 ### Remaining (needs owner accounts — see LAUNCH_CHECKLIST §1, §2b, §2c)
 - Apple Developer enrollment → APNs key, `GoogleService-Info.plist` (iOS builds fail without it),
-  iOS OAuth client for Google Sign-In, Supabase Apple provider
+  Supabase Apple provider (iOS OAuth client for Google Sign-In is already done)
 - IAP store setup: create the 4 consumable products + set verification secrets
   (code shipped 2026-07-13: `expo-iap` client + server-side receipt verification;
   Stripe removed — see LAUNCH_CHECKLIST §1)
