@@ -1,6 +1,7 @@
 'use client';
 
 import { useEffect, useRef, useState } from 'react';
+import { rememberSignupSource, signupSource } from '../lib/signupSource';
 
 export default function Waitlist() {
   const dialog = useRef<HTMLDialogElement>(null);
@@ -9,6 +10,7 @@ export default function Waitlist() {
   const [status, setStatus] = useState<'idle' | 'saving' | 'success' | 'error'>('idle');
   const [message, setMessage] = useState('');
   useEffect(() => {
+    rememberSignupSource();
     const open = (event: MouseEvent) => {
       const target = (event.target as Element).closest<HTMLAnchorElement>('[data-open-waitlist]');
       if (!target || !dialog.current || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
@@ -33,7 +35,7 @@ export default function Waitlist() {
     try {
       const response = await fetch(`${process.env.NEXT_PUBLIC_API_URL || 'https://dreamlog-production-f9e2.up.railway.app'}/waitlist`, {
         method: 'POST', headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ email: String(form.get('email') || '').trim(), website: form.get('website') || '' }),
+        body: JSON.stringify({ email: String(form.get('email') || '').trim(), website: form.get('website') || '', source: signupSource() }),
         signal: controller.signal,
       });
       if (!response.ok) {

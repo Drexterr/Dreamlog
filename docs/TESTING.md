@@ -23,7 +23,9 @@ honeypot handling, body limits and per-IP throttling. With the isolated local
 regression database, `TestIntegrationWaitlistConcurrentJoin` applies migration
 000049 and checks concurrent deduplication and RLS. Run the existing portal
 Postman simulation, then `node scripts/test-waitlist-ui.cjs` to exercise the
-actual React form over HTTP for success, duplicate, 429 and 503. Run the
+actual React form over HTTP for success, duplicate, 429 and 503.
+`node scripts/test-waitlist-source.cjs` (no simulation needed) checks that the
+form sends the link's `utm_source`. Run the
 production website export and `node scripts/check-website-export.cjs` to check
 all links and assets. Browser inspection verifies the three journal beats at
 different scroll positions plus mobile and reduced-motion layouts.

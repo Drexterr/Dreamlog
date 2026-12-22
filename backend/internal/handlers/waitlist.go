@@ -9,7 +9,7 @@ import (
 )
 
 type waitlistJoiner interface {
-	Join(context.Context, string, string) error
+	Join(ctx context.Context, email, website, source string) error
 }
 type WaitlistHandler struct{ svc waitlistJoiner }
 
@@ -21,6 +21,7 @@ func (h *WaitlistHandler) Join(c *gin.Context) {
 	var req struct {
 		Email   string `json:"email"`
 		Website string `json:"website"`
+		Source  string `json:"source"`
 	}
 	if err := c.ShouldBindJSON(&req); err != nil {
 		_ = c.Error(apierr.BadRequest("Enter a valid email address."))
@@ -28,7 +29,7 @@ func (h *WaitlistHandler) Join(c *gin.Context) {
 	}
 	ctx, cancel := context.WithTimeout(c.Request.Context(), 5*time.Second)
 	defer cancel()
-	if err := h.svc.Join(ctx, req.Email, req.Website); err != nil {
+	if err := h.svc.Join(ctx, req.Email, req.Website, req.Source); err != nil {
 		_ = c.Error(err)
 		return
 	}
