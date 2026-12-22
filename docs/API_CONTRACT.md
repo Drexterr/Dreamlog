@@ -11,16 +11,19 @@ Claude: Read this file before touching any handler in `backend/internal/handlers
 
 ### POST /waitlist
 Public launch notifications. JSON `{ "email": "you@example.com" }`; optional
-`website` is a honeypot and must be blank. Email is trimmed/lowercased, max 254
+`website` is a honeypot and must be blank; optional `source` is the page link's
+`utm_source` (`^[a-z0-9][a-z0-9_-]{0,63}$` after trim/lowercase; anything else is
+dropped, never an error). Email is trimmed/lowercased, max 254
 characters. No name, account, goal, journal or device information is collected.
 Joining authorizes the launch email described beside the submit button.
 Returns `200` `{ "message": "You're on the list. We'll email you when Ode launches." }`
 for new/duplicate addresses and honeypot submissions. Duplicates never change the
-original consent timestamp. No read/list endpoint exists. Invalid JSON/email or
+original consent timestamp or source. No read/list endpoint exists; count signups
+per source with `go run ./cmd/waitlist-stats` (no emails in its output). Invalid JSON/email or
 oversized body returns `400`; write failure `500`; per-IP burst 3, refill 1/minute
 returns `429` plus `Retry-After`. Responses never include submitted emails.
 Migration 000049 creates the API-only Supabase PostgreSQL `launch_waitlist` table
-with RLS enabled and no access for `anon` or `authenticated` roles.
+with RLS enabled and no access for `anon` or `authenticated` roles; 000050 adds `source`.
 
 
 ### GET /health

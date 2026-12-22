@@ -12,9 +12,16 @@ import (
 	"testing"
 )
 
-type waitlistTestStore struct{ calls int }
+type waitlistTestStore struct {
+	calls  int
+	source string
+}
 
-func (s *waitlistTestStore) Join(context.Context, string) error { s.calls++; return nil }
+func (s *waitlistTestStore) Join(_ context.Context, _, source string) error {
+	s.calls++
+	s.source = source
+	return nil
+}
 
 func TestWaitlistHTTP(t *testing.T) {
 	store := &waitlistTestStore{}
@@ -27,6 +34,7 @@ func TestWaitlistHTTP(t *testing.T) {
 	}{
 		{`{"email":"you@example.com"}`, 200},
 		{`{"email":"you@example.com"}`, 200},
+		{`{"email":"you@example.com","source":"reddit-sideproject"}`, 200},
 		{`{"email":"invalid"}`, 400},
 		{`{`, 400},
 		{`{"email":"you@example.com","website":"bot"}`, 200},
@@ -46,8 +54,11 @@ func TestWaitlistHTTP(t *testing.T) {
 			t.Fatal("email exposed")
 		}
 	}
-	if store.calls != 2 {
+	if store.calls != 3 {
 		t.Fatalf("unexpected writes: %d", store.calls)
+	}
+	if store.source != "reddit-sideproject" {
+		t.Fatalf("source not passed on: %q", store.source)
 	}
 }
 

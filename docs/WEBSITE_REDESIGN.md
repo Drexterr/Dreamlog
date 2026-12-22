@@ -88,7 +88,8 @@ ordinary order. A late CSS override had previously flattened the desktop scene.
 The hero and final launch actions open one goal-themed waitlist dialog. It asks
 only for email and states the launch-email purpose. `POST /waitlist` writes the
 normalized email to `launch_waitlist` in the existing Supabase PostgreSQL database.
-The goal stays in browser storage. The table has RLS enabled, no anonymous or
+The goal stays in browser storage. A link's `utm_source` is kept for the tab and
+sent with the signup, so each post's signups can be counted. The table has RLS enabled, no anonymous or
 authenticated role grant, no public list endpoint, and an API-only unique key.
 Duplicates return the same confirmation. The API uses a per-IP limiter and an
 unadvertised honeypot. Migration 000049 is applied at API startup after backend
