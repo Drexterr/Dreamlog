@@ -9,6 +9,7 @@ export const viewport: Viewport = {
 };
 
 export const metadata: Metadata = {
+  metadataBase: new URL('https://dreamlog-48f94.web.app'),
   icons: {
     icon: [
       { url: '/favicon-32.png', sizes: '32x32', type: 'image/png' },
@@ -30,6 +31,10 @@ export const metadata: Metadata = {
     description: 'Your thoughts, out loud. Voice journaling with AI reflections, mood patterns, and therapist sharing.',
     type: 'website',
     siteName: 'Ode',
+    images: [{ url: '/og-image.png', width: 1200, height: 630, alt: 'Ode. A journal you talk to.' }],
+  },
+  twitter: {
+    card: 'summary_large_image',
   },
 };
 

@@ -289,7 +289,7 @@ func TestIntegration_Migration048_BackfillsAndReverses(t *testing.T) {
 	}
 	exec(string(down))
 	var cols int
-	if err := db.QueryRow(ctx, `SELECT COUNT(*) FROM information_schema.columns WHERE table_name='entry_analysis' AND column_name='followup_crisis'`).Scan(&cols); err != nil || cols != 0 {
+	if err := db.QueryRow(ctx, `SELECT COUNT(*) FROM information_schema.columns WHERE table_schema=current_schema() AND table_name='entry_analysis' AND column_name='followup_crisis'`).Scan(&cols); err != nil || cols != 0 {
 		t.Fatalf("down migration must drop the column: %d %v", cols, err)
 	}
 	exec(string(up)) // and up again
